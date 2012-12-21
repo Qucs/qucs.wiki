@@ -46,23 +46,9 @@ The GUI should be functional, try to run `/Users/[username]/local/qucs/qucs.app/
 
 ## Compiling the Qucs core
 
-The Qucs-core code depends on [adms](http://sourceforge.net/projects/mot-adms/) to compile, which in turn depends on flex for its code generation. amds also makes use of the GD Perl module which might need to be installed.
+The Qucs-core code depends on [adms](http://sourceforge.net/projects/mot-adms/) to compile. 
 
-If you don't want to mess with the shipped Perl, I suggest you to `brew install perl`.
-
-<pre>
-brew install gd `#needed by the module`
-cd ~/build
-wget http://search.cpan.org/CPAN/authors/id/L/LD/LDS/GD-2.46.tar.gz
-tar xvfj GD-2.46.tar.gz 
-cd GD-2.46
-perl Makefile.PL 
-make
-make test
-make install
-</pre>
-
-To install adms, follow the step 5 on the adms README. Note that `glibtoolize` is used instead:
+Loosely follow step 5 on the adms README. Note that `glibtoolize` is used instead:
 <pre>
 cd ~/build
 wget http://downloads.sourceforge.net/project/mot-adms/adms-source/2.3/adms-2.3.0.tar.gz
@@ -73,16 +59,19 @@ aclocal
 glibtoolize --force --ltdl -c
 automake -a -c 
 autoconf
+chmod +x ./configure
+chmod +x auxconf/install-sh 
 `# I will install into Homebrew, it makes it easy to link/remove later on`
-sh configure --prefix=/usr/local/Cellar/adms/2.30 && make && make install && brew link amds
-brew link adms
+./configure --prefix=/usr/local/Cellar/adms/2.30 && make && make install && brew link adms
 </pre>
 
 Try `admsXml` on the terminal.
 
 Let's go back to qucs-core. Again following the [original instructions](http://qucs.sourceforge.net/download.html).
+I depends on a newer version of flex for it compilation `brew install flex`.
+
 <pre>
-cd ~/buils/qucs/qucs-core
+cd ~/buil/qucs/qucs-core
 sh autogen.sh
 ./configure --prefix=/Users/[username]/local/qucs --enable-maintainer-mode
 make && make install
@@ -91,7 +80,13 @@ make && make install
 Now the GUI should be able to reach the core solver. **Enjoy your Qucs simulations!**
 
 ## Documentation
-Haven't build them yet...
+Just like the original instructions
+<pre>
+cd ~/build/qucs/qucs-doc/
+sh autogen.sh 
+./configure --prefix=/Users/[username]/local/qucs --enable-maintainer-mode
+make && make install
+</pre>
 
 ## OS X bundle
 Haven't looked into this yet...
