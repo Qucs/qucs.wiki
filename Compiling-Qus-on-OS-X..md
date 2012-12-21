@@ -79,7 +79,7 @@ make && make install
 
 Now the GUI should be able to reach the core solver. **Enjoy your Qucs simulations!**
 
-## Documentation
+## Qucs Documentation
 Just like the original instructions
 <pre>
 cd ~/build/qucs/qucs-doc/
