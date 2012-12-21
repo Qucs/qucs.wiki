@@ -3,8 +3,6 @@ Here are my notes on how to compile Qucs 0.0.17 on OS X 10.8.2.
 Install the latest XCode and Command Line Tools.
 Use [Homebrew](http://mxcl.github.com/homebrew/) to install most of the other dependencies. They provide instructions on how to get it setup.
 
-~ not complete ~ work in progress ~
-
 ## Dependencies:
 We need to compile Qt 4 in order to get the Qt3Support (the bottled version doesn't have it). The current version is Qt 4.8.3.
 
