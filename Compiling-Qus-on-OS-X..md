@@ -87,7 +87,7 @@ sh autogen.sh
 make && make install
 </pre>
 
-Now the GUI should be able to reach the core solver. Happy simulation!
+Now the GUI should be able to reach the core solver. **Enjoy your simulations!**
 
 ## Documentation
 Haven't build them yet...
