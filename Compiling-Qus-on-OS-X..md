@@ -6,7 +6,8 @@ Use [Homebrew](http://mxcl.github.com/homebrew/) to install most of the other de
 ~ not complete ~ work in progress ~
 
 ## Dependencies:
-We need to compile Qt 4 in order to get the Qt3Support (the bottled version doesn't have it).
+We need to compile Qt 4 in order to get the Qt3Support (the bottled version doesn't have it). The current version is Qt 4.8.3.
+
 `brew install qt --with-qt3support`
 
 I haven't tried with the official SDK [dmg package](http://qt-project.org/downloads) for Mac.
