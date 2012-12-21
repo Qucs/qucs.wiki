@@ -68,7 +68,7 @@ chmod +x auxconf/install-sh
 Try `admsXml` on the terminal.
 
 Let's go back to qucs-core. Again following the [original instructions](http://qucs.sourceforge.net/download.html).
-I depends on a newer version of flex for it compilation `brew install flex`.
+It depends on a newer version of flex for compilation, just `brew install flex`.
 
 <pre>
 cd ~/buil/qucs/qucs-core
