@@ -1,4 +1,4 @@
-This are my notes on how to compile Qucs 0.0.17 on OS X 10.8.2.
+Here are my notes on how to compile Qucs 0.0.17 on OS X 10.8.2.
 
 Install the latest XCode and Command Line Tools.
 Use [Homebrew](http://mxcl.github.com/homebrew/) to install most of the other dependencies. They provide instructions on how to get it setup.
@@ -75,7 +75,7 @@ autoconf
 `# I will install into Homebrew, it makes it easy to link/remove later on`
 sh configure --prefix=/usr/local/Cellar/adms/2.30 && make && make install && brew link amds
 brew link adms
-</pre>.
+</pre>
 
 Try `admsXml` on the terminal.
 
@@ -87,7 +87,7 @@ sh autogen.sh
 make && make install
 </pre>
 
-Now the GUI should be able to reach the core. Happy simulation!
+Now the GUI should be able to reach the core solver. Happy simulation!
 
 ## Documentation
 Haven't build them yet...
