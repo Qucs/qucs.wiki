@@ -26,8 +26,6 @@ clone https://github.com/fransschreuder/qucs.git
 git checkout qucs-qt4-qt3support
 </pre>
 
-The configure needs some adjustments so that it can find the Qt headers and libraries.
-See changes on my branch `qt3support-osx` (haven't pushed yet). Perhaps [fransschreuder/qucs](https://github.com/fransschreuder/qucs) will pull it.
 
 ## Compiling the Qucs GUI
 With the above adjustments, just configure, compile and install. Just follow the [original instructions](http://qucs.sourceforge.net/download.html).
