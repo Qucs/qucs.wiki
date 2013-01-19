@@ -22,7 +22,7 @@ Place/extract the code somewhere. Something like:
 <pre>
 cd ~
 mkdir build; cd build
-git lone https://github.com/fransschreuder/qucs.git
+git clone https://github.com/fransschreuder/qucs.git
 git checkout qucs-qt4-qt3support
 </pre>
 
