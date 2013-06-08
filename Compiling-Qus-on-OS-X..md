@@ -38,64 +38,54 @@ git checkout post-release-0.0.17
 
 
 ## Compiling the Qucs GUI tools
-With the above dependencies and the code, it is a matter of configure/make/install. Just follow the [instructions for linux](http://qucs.sourceforge.net/build.shtml).
+With the above dependencies and the code, it is a matter of configure/make/install. Just follow the [Build Development Sources from Git Repository](http://qucs.sourceforge.net/build.shtml).
 
 <pre>
-cd qucs/
+cd ~/git/qucs-git/qucs
 sh autogen.sh
-./configure --prefix=/Users/[username]/local/qucs --enable-maintainer-mode
-make && make install
-cd ..
+./configure --prefix=/usr/local --enable-maintainer-mode
+make
+make install
 </pre>
 
-The GUI should be functional, try to run `/Users/[username]/local/qucs/qucs.app/Contents/MacOS/qucs`
+The GUI should be functional, try to run `/usr/local/qucs`.
+
+There should be also a alias under **/Applications/qucs**.
+
+However, the core solver still needs to be compiled.
 
 ## Compiling the Qucs core
 
-The Qucs-core code depends on [adms](http://sourceforge.net/projects/mot-adms/) to compile. 
-
-Loosely follow step 5 on the adms README. Note that `glibtoolize` is used instead:
-<pre>
-cd ~/build
-wget http://downloads.sourceforge.net/project/mot-adms/adms-source/2.3/adms-2.3.0.tar.gz
-tar xvfz adms-2.3.0.tar.gz
-cd adms_2.30_1180
-autoheader 
-aclocal
-glibtoolize --force --ltdl -c
-automake -a -c 
-autoconf
-chmod +x ./configure
-chmod +x auxconf/install-sh 
-`# I will install into Homebrew, it makes it easy to link/remove later on`
-./configure --prefix=/usr/local/Cellar/adms/2.30 && make && make install && brew link adms
-</pre>
-
-Try `admsXml` on the terminal.
-
-Let's go back to qucs-core. Again following the [original instructions](http://qucs.sourceforge.net/download.html).
 It depends on a newer version of flex for compilation, just `brew install flex`.
 
+To compile qucs-core:
 <pre>
-cd ~/buil/qucs/qucs-core
+cd ~/git/qucs-git/qucs
 sh autogen.sh
-./configure --prefix=/Users/[username]/local/qucs --enable-maintainer-mode
-make && make install
+./configure --prefix=/usr/local --enable-maintainer-mode
+make
+make install
 </pre>
 
-Now the GUI should be able to reach the core solver. **Enjoy your Qucs simulations!**
+Now the GUI should be able to reach the core solver. **Qucs should be ready to run simulations!**
+
+## Other tools
+Qucs can make use ASCO for optimization. It also uses FreeHDL and Icarus Verilog to run digital simulations.
+(I'm preparing instructions for these) 
 
 ## Qucs Documentation
+You need LaTex and ??? not sure... it's been a while I don't compile the documentation
+
 Just like the original instructions
 <pre>
-cd ~/build/qucs/qucs-doc/
-sh autogen.sh 
-./configure --prefix=/Users/[username]/local/qucs --enable-maintainer-mode
-make && make install
+cd ~/git/qucs-git/qucs-doc/
+sh autogen.sh
+./configure --prefix=/usr/local --enable-maintainer-mode
+make
+make install
 </pre>
 
-## OS X bundle
-Haven't looked into this yet...
-
-***
-That is it for now...
+## OS X package
+There are configuration files for PackageMaker under ~/git/qucs-git/qucs/contrib/pm/.
+Running them should collect all the installed files into a package.
+There is also a uninstall script on the above directory.
