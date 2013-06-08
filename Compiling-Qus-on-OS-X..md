@@ -20,7 +20,7 @@ The OS X shipped pkg-config, autoconf, automake might need and update, you will 
 `brew install pkg-config autoconf automake`
 
 ## Getting the Qucs Source.
-The official Qucs repository lives Sourceforge [Qucs git repo](https://sourceforge.net/p/qucs/git/ci/master/tree/).
+The official Qucs repository lives on Sourceforge [Qucs git repo](https://sourceforge.net/p/qucs/git/ci/master/tree/).
 
 There is also a official mirror on Github [fransschreuder/qucs](https://github.com/fransschreuder/qucs).
 
@@ -50,13 +50,13 @@ make install
 
 The GUI should be functional, try to run `/usr/local/qucs`.
 
-There should be also a alias under **/Applications/qucs**.
+There should be also a alias created under **/Applications/qucs**.
 
-However, the core solver still needs to be compiled.
+However, the core solver still needs to be compiled for simulations to work. 
 
 ## Compiling the Qucs core
 
-It depends on a newer version of flex for compilation, just `brew install flex`.
+You might need a newer version of flex for compilation, just `brew install flex`.
 
 To compile qucs-core:
 <pre>
@@ -70,7 +70,7 @@ make install
 Now the GUI should be able to reach the core solver. **Qucs should be ready to run simulations!**
 
 ## Other tools
-Qucs can make use ASCO for optimization. It also uses FreeHDL and Icarus Verilog to run digital simulations.
+Qucs can make use ASCO for optimization. It can also use FreeHDL and Icarus Verilog to run digital simulations.
 (I'm preparing instructions for these) 
 
 ## Qucs Documentation
@@ -87,5 +87,7 @@ make install
 
 ## OS X package
 There are configuration files for PackageMaker under ~/git/qucs-git/qucs/contrib/pm/.
+
 Running them should collect all the installed files into a package.
+
 There is also a uninstall script on the above directory.
