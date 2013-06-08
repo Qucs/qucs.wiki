@@ -1,31 +1,33 @@
 Here are my notes on how to compile Qucs 0.0.17 on OS X 10.8.2.
 
 Install the latest XCode and Command Line Tools.
-I use [Homebrew](http://mxcl.github.com/homebrew/) to install most of the other dependencies. They provide instructions on how to get it setup.
 
-_You can also get the dependencies from [MacPorts](http://www.macports.org/). The available Qucs Port should be updated as soon as we get a new stable release of 0.0.17_
+I used [Homebrew](http://mxcl.github.com/homebrew/) to install most of the other dependencies. They provide instructions on how to get it setup.
+
+_You can also get the dependencies from [MacPorts](http://www.macports.org/). The available Qucs Port should be updated as soon as there is new stable release of 0.0.17_
 
 ## Dependencies:
-We need to have Qt4 with Qt3Support. The latest version is Qt 4.8.4.
+You need to have Qt4 with Qt3Support. The latest version is Qt 4.8.4.
 
-With Homebre you have to compile Qt4 to get Qt3Support (the bottled version doesn't have it). 
+With Homebrew you need to compile Qt4 to get Qt3Support (the bottled version doesn't have it). 
 
 `brew install qt --with-qt3support`
 
-I haven't Qt4 for Mac from the official SDK [dmg package](http://qt-project.org/downloads). I expect it to have Qt3Support in it.
+I haven't tried Qt4 for Mac from the official SDK [dmg package](http://qt-project.org/downloads). I expect it to have Qt3Support included on it.
 
-The OS X shipped pkg-config, autoconf, automake might need and update (not sure!, I had them already installed).
+The OS X shipped pkg-config, autoconf, automake might need and update, you will get complains about versions. (I don't know what are the minimum versions, I had the latest already installed).
+
 `brew install pkg-config autoconf automake`
 
 ## Getting the Qucs Source.
-The official Qucs repository has not received attention in a while. Currently some activity concerning the Qt4 -> Qt3Support is taking place on the following repository: [fransschreuder/qucs](https://github.com/fransschreuder/qucs).
+The official Qucs repository lives on https://sourceforge.net/p/qucs/git/ci/master/tree/
 
-Either clone or download a tarball of the `qucs-qt4-qt3support` branch.
+There is also a official mirror on Github [fransschreuder/qucs](https://github.com/fransschreuder/qucs).
 
 Place/extract the code somewhere. Something like:
 <pre>
 cd ~
-mkdir build; cd build
+mkdir git; cd git
 git clone https://github.com/fransschreuder/qucs.git
 git checkout qucs-qt4-qt3support
 </pre>
