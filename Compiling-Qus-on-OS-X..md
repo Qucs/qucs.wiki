@@ -13,14 +13,15 @@ With Homebrew you need to compile Qt4 to get Qt3Support (the bottled version doe
 
 `brew install qt --with-qt3support`
 
-I haven't tried Qt4 for Mac from the official SDK [dmg package](http://qt-project.org/downloads). I expect it to have Qt3Support included on it.
+_I haven't tried Qt4 for Mac from the official SDK [dmg package](http://qt-project.org/downloads). I expect it to have Qt3Support included on it._
 
 The OS X shipped pkg-config, autoconf, automake might need and update, you will get complains about versions. (I don't know what are the minimum versions, I had the latest already installed).
 
 `brew install pkg-config autoconf automake`
 
 ## Getting the Qucs Source.
-The official Qucs repository lives Sourceforge [Qucs](https://sourceforge.net/p/qucs/git/ci/master/tree/)
+The official Qucs repository lives Sourceforge [Qucs git repo](https://sourceforge.net/p/qucs/git/ci/master/tree/).
+
 There is also a official mirror on Github [fransschreuder/qucs](https://github.com/fransschreuder/qucs).
 
 You can get the master branch with:
@@ -37,7 +38,7 @@ git checkout post-release-0.0.17
 
 
 ## Compiling the Qucs GUI tools
-With the above dependencies and the code, it is a matter of configure/make/install. Just follow the [original instructions for linux](http://qucs.sourceforge.net/download.html).
+With the above dependencies and the code, it is a matter of configure/make/install. Just follow the [instructions for linux](http://qucs.sourceforge.net/build.shtml).
 
 <pre>
 cd qucs/
