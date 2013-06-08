@@ -20,21 +20,24 @@ The OS X shipped pkg-config, autoconf, automake might need and update, you will 
 `brew install pkg-config autoconf automake`
 
 ## Getting the Qucs Source.
-The official Qucs repository lives on https://sourceforge.net/p/qucs/git/ci/master/tree/
-
+The official Qucs repository lives Sourceforge [Qucs](https://sourceforge.net/p/qucs/git/ci/master/tree/)
 There is also a official mirror on Github [fransschreuder/qucs](https://github.com/fransschreuder/qucs).
 
-Place/extract the code somewhere. Something like:
+You can get the master branch with:
 <pre>
 cd ~
 mkdir git; cd git
-git clone https://github.com/fransschreuder/qucs.git
-git checkout qucs-qt4-qt3support
+git clone git://git.code.sf.net/p/qucs/git qucs-git
+</pre>
+
+If you want to contribute to Qt4 migration you should look under another branch:
+<pre>
+git checkout post-release-0.0.17
 </pre>
 
 
-## Compiling the Qucs GUI
-With the above adjustments, just configure, compile and install. Just follow the [original instructions](http://qucs.sourceforge.net/download.html).
+## Compiling the Qucs GUI tools
+With the above dependencies and the code, it is a matter of configure/make/install. Just follow the [original instructions for linux](http://qucs.sourceforge.net/download.html).
 
 <pre>
 cd qucs/
