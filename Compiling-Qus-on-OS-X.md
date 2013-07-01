@@ -32,7 +32,7 @@ git clone git://git.code.sf.net/p/qucs/git qucs-git
 </pre>
 
 
-## Compiling the Qucs GUI tools
+## Compiling the Qucs GUI and tools
 With the above dependencies and the code, it is a matter of configure/make/install. Just follow the [Build Development Sources from Git Repository](http://qucs.sourceforge.net/build.shtml).
 
 <pre>
@@ -55,7 +55,7 @@ You might need a newer version of flex for compilation, just `brew install flex`
 
 To compile qucs-core:
 <pre>
-cd ~/git/qucs-git/qucs
+cd ~/git/qucs-git/qucs-core/
 sh autogen.sh
 ./configure --prefix=/usr/local --enable-maintainer-mode
 make
