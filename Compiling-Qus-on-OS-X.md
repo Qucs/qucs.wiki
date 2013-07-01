@@ -1,4 +1,4 @@
-Here are my notes on how to compile Qucs 0.0.17 on OS X 10.8.2.
+Here are my notes on how to compile Qucs 0.0.17 on OS X 10.8.4.
 
 Install the latest XCode and Command Line Tools.
 
