@@ -43,7 +43,7 @@ make
 make install
 </pre>
 
-The GUI should be functional, try to run `/usr/local/qucs`.
+The GUI should be functional, try to run `/usr/local/bin/qucs`.
 
 There should be also a alias created under **/Applications/qucs**.
 
