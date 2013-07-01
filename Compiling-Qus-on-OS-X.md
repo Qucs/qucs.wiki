@@ -31,11 +31,6 @@ mkdir git; cd git
 git clone git://git.code.sf.net/p/qucs/git qucs-git
 </pre>
 
-If you want to contribute to Qt4 migration you should look under another branch:
-<pre>
-git checkout post-release-0.0.17
-</pre>
-
 
 ## Compiling the Qucs GUI tools
 With the above dependencies and the code, it is a matter of configure/make/install. Just follow the [Build Development Sources from Git Repository](http://qucs.sourceforge.net/build.shtml).
