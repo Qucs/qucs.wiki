@@ -15,9 +15,9 @@ With Homebrew you need to compile Qt4 to get Qt3Support (the bottled version doe
 
 _I haven't tried Qt4 for Mac from the official SDK [dmg package](http://qt-project.org/downloads). I expect it to have Qt3Support included on it._
 
-The OS X shipped pkg-config, autoconf, automake might need and update, you will get complains about versions. (I don't know what are the minimum versions, I had the latest already installed).
+The OS X shipped pkg-config, autoconf, automake might need and update, you will get complains about versions. (I don't know what are the minimum versions, I had the latest already installed). You also need git for the source code repository.
 
-`brew install pkg-config autoconf automake`
+`brew install pkg-config autoconf automake git`
 
 ## Getting the Qucs Source.
 The official Qucs repository lives on Sourceforge [Qucs git repo](https://sourceforge.net/p/qucs/git/ci/master/tree/).
