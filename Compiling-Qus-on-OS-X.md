@@ -1,20 +1,20 @@
-Here are my notes on how to compile Qucs 0.0.17 on OS X 10.8.4.
+Here are my notes on how to compile Qucs 0.0.18 (master) on OS X 10.8.4.
 
 Install the latest XCode and/or Command Line Tools.
 The compilation toolchain can be obtained by downloading [XCode](http://developer.apple.com/xcode/), the smaller [Command Line Tools](https://developer.apple.com/downloads/) (free Apple account required) or the even smaller [OSX-GCC-Installer](http://github.com/kennethreitz/osx-gcc-installer) package. 
 
 I used [Homebrew](http://mxcl.github.com/homebrew/) to install most of the other dependencies. They provide instructions on how to get it setup.
 
-_You can also get the dependencies from [MacPorts](http://www.macports.org/). The available Qucs Port should be updated as soon as there is new stable release of 0.0.17_
+_You can also get the dependencies from [MacPorts](http://www.macports.org/). The available Qucs Port should be updated as soon as there is new stable release of 0.0.17 (volunteers here?)_
 
 ## Dependencies:
-You need to have Qt4 with Qt3Support. The latest version is Qt 4.8.4.
+You need to have Qt4 with Qt3Support. The latest version is Qt 4.8.5.
 
 With Homebrew you need to compile Qt4 to get Qt3Support (the bottled version doesn't have it). 
 
 `brew install qt --with-qt3support`
 
-_I haven't tried Qt4 for Mac from the official SDK [dmg package](http://qt-project.org/downloads). I expect it to have Qt3Support included on it._
+_The Qt4 official SDK [dmg package](http://qt-project.org/downloads) is also fine. However the current autotools build is based on pkg-config which is by default not available on the official Qt for Mac. There is some initial work with CMake to overcome this limitation._
 
 The OS X shipped pkg-config, autoconf, automake might need and update, you will get complains about versions. (I don't know what are the minimum versions, I had the latest already installed). You also need git for the source code repository.
 
