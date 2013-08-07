@@ -1,7 +1,7 @@
 Here are my notes on how to compile Qucs 0.0.18 (master) on OS X 10.8.4.
 
 Install the latest XCode and/or Command Line Tools.
-The compilation toolchain can be obtained by downloading [XCode](http://developer.apple.com/xcode/), the smaller [Command Line Tools](https://developer.apple.com/downloads/) (free Apple account required) or the even smaller [OSX-GCC-Installer](http://github.com/kennethreitz/osx-gcc-installer) package. 
+The compilation toolchain can be obtained by downloading [XCode](http://developer.apple.com/xcode/), the smaller [Command Line Tools](https://developer.apple.com/downloads/) (free Apple account required). 
 
 I used [Homebrew](http://mxcl.github.com/homebrew/) to install most of the other dependencies. They provide instructions on how to get it setup.
 
