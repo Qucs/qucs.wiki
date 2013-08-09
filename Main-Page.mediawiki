@@ -1,12 +1,10 @@
-[[Category:General]]
-<big>'''Qucs project.'''</big>
 
 Visit [http://qucs.sourceforge.net/ Qucs homepage] for more project related
 information.
 
 
 == Latest release ==
-Qucs version [http://prdownloads.sourceforge.net/qucs/qucs-0.0.16.tar.gz?download 0.0.16] can be downloaded.
+Qucs version [http://prdownloads.sourceforge.net/qucs/qucs-0.0.17.tar.gz?download 0.0.17] can be downloaded.
 
 == What's Qucs? ==
 So far Qucs is not yet finished... but it is on the road.
