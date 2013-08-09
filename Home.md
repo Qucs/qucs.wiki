@@ -1,13 +1,21 @@
 Welcome to my Qucs wiki!
-Here you can find some notes on
-[ Compiling Qus on OS X.](https://github.com/guitorri/qucs/wiki/Compiling-Qus-on-OS-X)
 
+### Test migration from Sourceforge MediaWiki to Github Wiki (using Markdown and MediaWiki)
 
-====
-Wiki
-====
-TEST MIGRATE OF SOURCEFORGE MEDIAWIKI TO GITHUB WIKI
-Note, there are other pages in this wiki that are not linked to from
-here.  See them all `here <https://github.com/guitorri/qucs/wiki/_pages>`__.
+## Main page
 
+Page with general information about Qucs.
+
+* [[Main Page]]
+
+## Examples
+
+A few examples of simulations using Qucs.
+
+* [[DC Simulation]]
+* [[Time Domain Simulation]]
+* [[Parameter Sweep]]
+
+Build and Install
+* [[Compiling Qus on OS X]]
 
