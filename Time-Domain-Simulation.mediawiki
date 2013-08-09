@@ -15,7 +15,7 @@ We have there an inductor with L=10nH and a capacitor with C=1uF in parallel.  T
 
 In order to see the circuit in action an excitation is required.  In the below figure a DC voltage source and a resistor in series is feed to the "out" node via a time switch.
 
-[[Time-Domain-Simulation/gclcresonanceex.png]]
+[[Time-Domain-Simulation/lcresonanceex.png]]
 
 The time switch can be found in the "Components" tab in the "lumped components" category.  The time switch has been chosen to be initially closed (init=on) and open at 1us.
 
@@ -35,7 +35,7 @@ After the switch has been opened the LC tank is meant to store energy persisting
 
 These hand calculations have been typed into equations on the schematic as shown in the next figure.
 
-[[Time-Domain-Simulation/gclcequations.png]]
+[[Time-Domain-Simulation/lcequations.png]]
 
 The equations demonstrate how to use component property values in schematic equations.
 
@@ -43,7 +43,7 @@ The equations demonstrate how to use component property values in schematic equa
 
 In order to simulate the circuit in the time domain a transisent simulation box is required.  It can be found in the "Components" tab in the "simulations" category.
 
-[[Time-Domain-Simulation/gclcresonancesim.png]]
+[[Time-Domain-Simulation/lcresonancesim.png]]
 
 From hand calculations it is expected that the LC tank oscillates at 1.6MHz.  Thus in the transisent simulation box a stop time of 10us is chosen.  Thus approximately 15 cycles of the oscillation will be seen.  The number of simulation steps is sufficiently high (here 400) chosen in order to see a smooth waveform.
 
@@ -51,6 +51,6 @@ From hand calculations it is expected that the LC tank oscillates at 1.6MHz.  Th
 
 After the simulation has been started a tabular diagram is used to display the hand calculation results and a cartesian diagram to display the voltage waveform at the node "out".
 
-[[Time-Domain-Simulation/gclcresonanceresult.png]]
+[[Time-Domain-Simulation/lcresonanceresult.png]]
 
 The hand calculation formulaes can be verified to be correct.  In the waveform plot it can be seen that voltage keeps zero as long as the switch is closed up to 1us.  With the switch opened after 1us the LC tank starts oscillating with the precalculated frequency and amplitude.
