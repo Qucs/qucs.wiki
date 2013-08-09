@@ -4,7 +4,7 @@ Welcome to my Qucs wiki!
 
 ## Main page
 
-Page with general information about Qucs.
+Page with general information about the Qucs project.
 
 * [[Main Page]]
 
