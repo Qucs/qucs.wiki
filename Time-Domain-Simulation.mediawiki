@@ -7,7 +7,7 @@ A simple LC tank circuit is used to demonstrate the usage of the transient simul
 
 For time domain simulation a parallel LC resonance circuit is chosen as depicted in the below figure.  
 
-[[lcresonance.png]]
+[[Lcresonance.png]]
 
 We have there an inductor with L=10nH and a capacitor with C=1uF in parallel.  The unknown node has been named "out" and the other node has been set to ground.
 
