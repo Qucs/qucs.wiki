@@ -26,7 +26,7 @@ So far we were working on the GUI and on some basic simulation features. In fact
 
 == Project Logo ==
 
-[[Image:Qucslogo.png]]
+[[Qucslogo.png]]
 
 == Operating System ==
 
