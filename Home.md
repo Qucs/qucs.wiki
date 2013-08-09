@@ -16,6 +16,9 @@ A few examples of simulations using Qucs.
 * [[Time Domain Simulation]]
 * [[Parameter Sweep]]
 
-Build and Install
-* [[Compiling Qus on OS X]]
+## Build and Install
+
+Qucs can be built and installed in every major distribution.
+
+* [[Compiling Qucs on OS X]]
 
