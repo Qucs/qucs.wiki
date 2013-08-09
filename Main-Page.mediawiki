@@ -20,8 +20,8 @@ Qucs is an integrated circuit simulator which means you are able to setup a circ
 So far we were working on the GUI and on some basic simulation features. In fact there is now a kind of useful user interface for setting up schematics and presenting simulation results in various types of diagrams. DC, AC, S-parameter, noise and transient analysis is possible, mathematical equations and use of a subcircuit hierarchy are available. Anyway, a lot of work has to be done and thus we are looking for people who want to support the project.
 
 === Examples ===
-[[DC Simulation]]
-[[Time Domain Simulation]]
+[[DC Simulation]] |
+[[Time Domain Simulation]] |
 [[Parameter Sweep]]
 
 == Project Logo ==
@@ -30,7 +30,9 @@ So far we were working on the GUI and on some basic simulation features. In fact
 
 == Operating System ==
 
-Qucs is currently developed under the GNU/Linux OS using the standard autotools with no special effort to support other operating systems. Qucs is said to be successfully compiled and run on Solaris, NetBSD, FreeBSD, MacOS, Windows and Cygwin... help is needed ! 
+Qucs is currently developed under the GNU/Linux OS using the standard autotools with no special effort to support other operating systems. 
+
+Qucs is said to be successfully compiled and run on Solaris, NetBSD, FreeBSD, MacOS, Windows and Cygwin... help is needed ! 
 
 == Install ==
 
