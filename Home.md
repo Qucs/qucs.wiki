@@ -1,6 +1,4 @@
-Welcome to my Qucs wiki!
-
-### Test migration from Sourceforge MediaWiki to Github Wiki (using Markdown and MediaWiki)
+_Test migration from Sourceforge MediaWiki to Github Wiki (using Markdown and MediaWiki)_
 
 ## Main page
 
