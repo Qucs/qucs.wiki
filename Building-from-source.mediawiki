@@ -1,0 +1,30 @@
+[[Category:Documentation]]
+
+==Under Construction !!! ==
+
+== Dependencies ==
+Qt >=4 (latest is 4.8.4) (with Qt3Support enabled)
+Autoconf version 2.64 (at least)
+GNU automake 1.7.0 (at least)
+flex 2.5.31 (but at least 2.5.9)
+GNU Bison 1.875d
+GNU M4 (any version)
+GNU gperf 3.0.1
+
+== Linux ==
+
+Getting the dependencies for Debian / Ubuntu:
+
+sudo apt-get install build-essential
+sudo apt-get install automake autoconf
+sudo apt-get install libqt4
+sudo apt-get install gperf
+
+What else?
+
+== Mac OS X ==
+
+To compile Qucs it is needed to install GCC. GCC can be obtained by downloading [http://developer.apple.com/xcode/ XCode], the smaller [https://developer.apple.com/downloads/ Command Line Tools] (free Apple account required) or the even smaller [http://github.com/kennethreitz/osx-gcc-installer OSX-GCC-Installer] package.
+
+
+== Windows ==
