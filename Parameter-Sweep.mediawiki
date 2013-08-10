@@ -69,3 +69,6 @@ Double-clicking the marker issues the marker dialog where the user can edit the 
 Generally spoken parameter sweeps are a very powerful possibility for design analysis, especially when hand-calculation formulaes are not available or device properties unknown.  Resulting waveforms can do visualize component property incluences on circuit performance in a convenient way.
 
 It can be added that parameter sweeps can be nested.  Defining a second and more sweep variables and setting up parameter sweep boxes to sweep another parameter sweep gets you three and more dimensional simulation data results. Also parameter sweep parameters are not limited to reside in component parameter values, but also in equations.
+
+----
+Author: Stefan Jahn (2009)
