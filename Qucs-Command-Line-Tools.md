@@ -1,8 +1,15 @@
+## qucs
+Translate schematic (.sch) into netlist
+<pre>
+$qucs -h
+missing
+</pre>
+
 ## qucsator
 Qucsator is the simulation backend. It is a command line circuit simulator.
 Available options:
 <pre>
-$qucsator -h
+$qucsator
 Usage: /Users/guilherme/local/qucs-master/bin/qucsator [OPTION]...
 
   -h, --help     display this help and exit
@@ -12,13 +19,11 @@ Usage: /Users/guilherme/local/qucs-master/bin/qucsator [OPTION]...
   -b, --bar      enable textual progress bar
   -g, --gui      special progress bar used by gui
   -c, --check    check the input netlist and exit
-
-Report bugs to &lt;qucs-bugs@lists.sourceforge.net>.
 </pre>
 
 ## qucsconv
 <pre>
-$qucsconv -h
+$qucsconv
 Usage: /Users/guilherme/local/qucs-master/bin/qucsconv [OPTION]...
 
   -h, --help      display this help and exit
@@ -31,6 +36,26 @@ Usage: /Users/guilherme/local/qucs-master/bin/qucsconv [OPTION]...
   -g  GNDNODE     replace ground node
   -d  DATANAME    data variable specification
   -c, --correct   enable node correction
-
-Report bugs to &lt;qucs-bugs@lists.sourceforge.net>.
 </pre>
+
+## qucsdigilib
+<pre>
+$qucsdigilib -h
+Usage: /Users/guilherme/local/qucs-master/bin/qucsdigilib &lt;<netlist.txt> &lt;directory> &lt;entity> &lt;library>
+Directory has to contain the file 'netlist.txt'.
+</pre>
+
+## qucsveri
+<pre>
+$qucsveri -h
+Usage: /Users/guilherme/local/qucs-master/bin/qucsveri &lt;netlist.txt> &lt;output.dat> &lt;time> &lt;directory> &lt;bindirectory> [&lt;convoption>]
+Directory has to contain the file 'netlist.txt'.
+</pre>
+
+## qucsdigilib 
+<pre>
+$qucsdigilib
+Usage: /Users/guilherme/local/qucs-master/bin/qucsdigilib &lt;netlist.txt> &lt;directory> &lt;entity> &lt;library>
+Directory has to contain the file 'netlist.txt'.
+</pre>
+
