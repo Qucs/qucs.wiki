@@ -1,4 +1,5 @@
 ## qucsator
+Qucsator is the simulation backend. It is a command line circuit simulator.
 Available options:
 <pre>
 $qucsator -h
@@ -15,3 +16,21 @@ Usage: /Users/guilherme/local/qucs-master/bin/qucsator [OPTION]...
 Report bugs to &lt;qucs-bugs@lists.sourceforge.net>.
 </pre>
 
+## qucsconv
+<pre>
+$qucsconv -h
+Usage: /Users/guilherme/local/qucs-master/bin/qucsconv [OPTION]...
+
+  -h, --help      display this help and exit
+  -v, --version   display version information and exit
+  -i  FILENAME    use file as input file (default stdin)
+  -o  FILENAME    use file as output file (default stdout)
+  -if FORMAT      input data specification (e.g. spice)
+  -of FORMAT      output data specification (e.g. qucs)
+  -a, --noaction  do not include netlist actions in the output
+  -g  GNDNODE     replace ground node
+  -d  DATANAME    data variable specification
+  -c, --correct   enable node correction
+
+Report bugs to &lt;qucs-bugs@lists.sourceforge.net>.
+</pre>
