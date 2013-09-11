@@ -1,4 +1,3 @@
-
 ### master
 This is the main development branch of Qucs.
 
@@ -13,6 +12,8 @@ Add simple command line options to convert Qucs schematics (.sch) into Qucs netl
 
 ### new_GraphicsView
 Initial attempt to convert the schematic area into using the GraphicsView framework.
+
+Ported symbols as GraphicsItem: ground, resistor. 
 
 ### qrc_resources
 Add images and icons as resources into the binary application. 
