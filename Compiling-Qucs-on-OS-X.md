@@ -87,3 +87,8 @@ There are configuration files for PackageMaker under ~/git/qucs-git/qucs/contrib
 Running them should collect all the installed files into a package.
 
 There is also a uninstall script on the above directory.
+
+## Bundles
+The current build already creates bundles for the GUI applications during install.
+
+The build with CMake only bundles: qucs, qucsattenuator, qucstrans
