@@ -14,7 +14,7 @@ With Homebrew you need to compile Qt4 to get Qt3Support (the bottled version doe
 
 `brew install qt --with-qt3support`
 
-_The Qt4 official SDK [dmg package](http://qt-project.org/downloads) is also fine. However the current autotools build is based on pkg-config which is by default not available on the official Qt for Mac. There is some initial work with CMake to overcome this limitation._
+The Qt4 official SDK [dmg package](http://qt-project.org/downloads) is also fine.
 
 The OS X shipped pkg-config, autoconf, automake might need and update, you will get complains about versions. (I don't know what are the minimum versions, I had the latest already installed). You also need git for the source code repository.
 
