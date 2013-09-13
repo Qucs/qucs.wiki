@@ -26,5 +26,9 @@ qucs-doc
 
 
 ## Code::Blocks
-ProjectsOnly available for:
+Currently only available for:
 qucs
+
+Code::Blocks projects can be created out of the CMake files:
+
+     cmake . -G "CodeBlocks - Unix Makefiles"
