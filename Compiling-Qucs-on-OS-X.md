@@ -82,13 +82,13 @@ make install
 </pre>
 
 ## OS X package
-There are configuration files for PackageMaker under ~/git/qucs-git/qucs/contrib/pm/.
+There are configuration files for PackageMaker under `~/git/qucs-git/qucs/contrib/pm/`.
 
 Running them should collect all the installed files into a package.
 
 There is also a uninstall script on the above directory.
 
 ## Bundles
-The current build already creates bundles for the GUI applications during install.
+The current autotools setup already creates Mac bundles for the GUI applications during `make install`.
 
-The build with CMake only bundles: qucs, qucsattenuator, qucstrans
+The build with CMake can aslo create Mac bundles for all apps (qusc, qucs-attenuator, qucs-edit, qucs-filter, qucs-help, qucs-lib, qucs-transcalc).
