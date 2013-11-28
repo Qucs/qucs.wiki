@@ -89,7 +89,7 @@ Compilation of Qt from source can be achieved with a newer MinGW GCC version. Th
     export QTDIR=/c/Qt/4.8.5/
     cd /c/git/qucs/qucs
     autogen.sh
-    ./configure --enable-maintainer-mode --prefix="C:\\Qucs"
+    ./configure --enable-maintainer-mode --prefix="C:/Qucs"
     make
     make install
     ```
@@ -108,7 +108,7 @@ Compilation of Qt from source can be achieved with a newer MinGW GCC version. Th
 
     ```
     mount --replace c:/mingw-gcc440 /mingw
-    ./configure --enable-maintainer-mode --with-mkadms=/mingw/bin/admsXml.exe --prefix="C:\\Qucs"
+    ./configure --enable-maintainer-mode --with-mkadms=/mingw/bin/admsXml.exe --prefix="C:/Qucs"
     make
     make install
     ```
