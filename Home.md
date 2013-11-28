@@ -26,4 +26,5 @@ A few examples of simulations using Qucs.
 Qucs can be built and installed in every major distribution.
 
 * [[Compiling Qucs on OS X]]
+* [[Compiling Qucs on Windows (MinGW32 Native)]]
 
