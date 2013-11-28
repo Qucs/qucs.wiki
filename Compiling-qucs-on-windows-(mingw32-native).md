@@ -108,7 +108,7 @@ Compilation of Qt from source can be achieved with a newer MinGW GCC version. Th
 
     ```
     mount --replace c:/mingw-gcc440 /mingw
-    ./configure --enable-maintainer-mode --with-mkadms=/mingw/bin/admsXml.exe
+    ./configure --enable-maintainer-mode --with-mkadms=/mingw/bin/admsXml.exe --prefix=/c/Qucs
     make
     make install
     ```
