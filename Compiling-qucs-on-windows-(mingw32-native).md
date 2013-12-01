@@ -66,6 +66,7 @@ Compilation of Qt from source can be achieved with a newer MinGW GCC version. Th
 
  * From the latest [MinGW](http://www.mingw.org/), install the [MSYS](http://www.mingw.org/wiki/MSYS) shell
    * Download [mingw-get-setup.exe](https://sourceforge.net/projects/mingw/files/latest/download)
+   * Install it to: `C:\MinGW`
    * Install only MSYS, select the *mingw-developer-tools*, apply to install
    * Make sure `c:\MinGW\bin` is on the Windows PATH.
 
