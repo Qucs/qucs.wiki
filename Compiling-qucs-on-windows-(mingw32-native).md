@@ -72,7 +72,7 @@ Compilation of Qt from source can be achieved with a newer MinGW GCC version. Th
 
 ### 5 - Build Qucs
 
-  * Get the sources, either the latest GIT or a dayly snapshot.
+  * Get the sources, either the latest [GIT](http://qucs.sourceforge.net/build.html#build_git) or a [daily snapshot](http://sourceforge.net/p/qucs/git/ci/master/tarball).
 
  	* Lets assume the Qucs source is on `C:\git\qucs`
 
