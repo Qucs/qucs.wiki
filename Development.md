@@ -32,3 +32,7 @@ qucs
 Code::Blocks projects can be created out of the CMake files:
 
      cmake . -G "CodeBlocks - Unix Makefiles"
+
+## Further Development Ideas
+
+see [[Development Ideas]]
