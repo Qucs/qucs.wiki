@@ -35,4 +35,4 @@ Code::Blocks projects can be created out of the CMake files:
 
 ## Further Development Ideas
 
-see [[Development Ideas]]
+see [here](https://github.com/Qucs/qucs.github.io/wiki)
