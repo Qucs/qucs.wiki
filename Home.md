@@ -21,10 +21,16 @@ A few examples of simulations using Qucs.
 * [[Time Domain Simulation]]
 * [[Parameter Sweep]]
 
-## Build and Install
+## Build 
 
 Qucs can be built and installed in every major distribution.
 
+* [[Build Darwin]]
+* [[Build Linux]]
+* [[Build Windows]]
+
+---
+### Build old drafts
 * [[Compiling Qucs on OS X]]
 * [[Compiling Qucs on Windows (MinGW32 Native)]]
 
