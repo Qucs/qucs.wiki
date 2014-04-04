@@ -28,6 +28,7 @@ Qucs can be built and installed in every major distribution.
 * [[Build Darwin]]
 * [[Build Linux]]
 * [[Build Windows]]
+* Build FreeBSD in preparation
 
 ---
 ### Build old drafts
