@@ -67,8 +67,8 @@ Either (1) clone the Git repository or (2) download a repository snapshot.
 From the terminal
 
 ```
-  export QUCSDIR=/home/[username]/local/qucs-auto
-  ~/local/qucs-auto/qucs
+  export QUCSDIR=/home/`id -un`/local/qucs-auto
+  ~/local/qucs-auto/bin/qucs
 ```
 
 ---
