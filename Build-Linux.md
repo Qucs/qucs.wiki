@@ -1,4 +1,3 @@
-
 # Build Instructions - Debian - Qt 4.8.5 - GCC 4.7
 
 
@@ -52,14 +51,14 @@ Either (1) clone the Git repository or (2) download a repository snapshot.
 ```
   cd ~/git/qucs-git/qucs
   sh autogen.sh
-  ./configure --enable-maintainer-mode --prefix=/home/[username]/local/qucs-auto
+  ./configure --enable-maintainer-mode --prefix=/home/`id -un`/local/qucs-auto
   make install
 ```
 
 ```
   cd ~/git/qucs-git/qucs-core/
   sh bootstrap.sh
-  ./configure --enable-maintainer-mode --prefix=/home/[username]/local/qucs-auto
+  ./configure --enable-maintainer-mode --prefix=/home/`id -un`/local/qucs-auto
   make install
 ```
 
@@ -86,7 +85,7 @@ A version of ADMS with CMake build can be found [here](https://github.com/luther
 ```
   cd ~/git/qucs-git/qucs
   mkdir build; cd build
-  cmake .. -DCMAKE_INSTALL_PREFIX=/home/[username]/local/qucs-cmake
+  cmake .. -DCMAKE_INSTALL_PREFIX=/home/`id -un`/local/qucs-cmake
   make install
 ```
 
@@ -96,7 +95,7 @@ A version of ADMS with CMake build can be found [here](https://github.com/luther
 ```
   cd ~/git/qucs-git/qucs-core/
   mkdir build; cd build
-  cmake .. -DCMAKE_INSTALL_PREFIX=/home/[username]/local/qucs-cmake -DADMSXML=/path/to/admsXml
+  cmake .. -DCMAKE_INSTALL_PREFIX=/home/`id -un`/local/qucs-cmake -DADMSXML=/path/to/admsXml
   make install
 ```
 
