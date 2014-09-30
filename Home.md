@@ -1,10 +1,7 @@
 Welcome to the Qucs wiki!
 
-## Main Wiki page
+General information about Qucs can be found on the wiki [[Main Page]].
 
-Page with general information about the Qucs project.
-
-* [[Main Page]]
 
 ## Links
 * [Project website](http://qucs.sourceforge.net/)
