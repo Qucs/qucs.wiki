@@ -1,5 +1,8 @@
 ### Qucs Project
 * [[Home]]
+* [[Build Darwin]]
+* [[Build Linux]]
+* [[Build Windows]]
 
 ### Examples
 * [[DC Simulation]]
