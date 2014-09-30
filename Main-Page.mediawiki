@@ -28,4 +28,4 @@ Qucs is released under the GPL license and so it is free for free programmers an
 
 == Reference ==
 
-Qt® is a registered trademark of Digia Plc and/or its subsidiaries in Finland and other countries. Visit [http://qt-project.org/ here] for further information on the Qt Project.
+Qt® is a registered trademark of Digia Plc and/or its subsidiaries in Finland and other countries. Visit [http://qt-project.org/ Qt Project] for further information.
