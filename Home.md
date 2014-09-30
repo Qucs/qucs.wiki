@@ -1,6 +1,9 @@
-Welcome to the Qucs wiki!
+[[images/qucs.png|align=center]] 
+
+## Welcome to the Qucs wiki!
 
 General information about Qucs can be found on the wiki [[Main Page]].
+
 
 
 ## Links
