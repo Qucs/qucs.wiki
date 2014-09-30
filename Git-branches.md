@@ -1,6 +1,6 @@
 ## Qucs repositories:
 
-In this page we should keep a brief overview of what is happening on the development branches.
+In this page we should keep a brief overview of what is happening on the development branches. The content of this page can quickly stale, in this case, please refer to the repositories and update this page.
 
 Currently we maintain two Git repositories:
  * <https://sourceforge.net/p/qucs/git>
