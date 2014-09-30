@@ -6,7 +6,7 @@
 * [[Build Linux]]
 * [[Build Windows]]
 
-### Examples
+### [[Examples]]
 * [[DC Simulation]]
 * [[Time Domain Simulation]]
 * [[Parameter Sweep]]
