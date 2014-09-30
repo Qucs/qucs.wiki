@@ -1,4 +1,4 @@
-<big>How to sweep design variables.</big>
+= How to sweep design variables =
 
 The example guides the reader through the process of setting up a parameter sweep.  It is especially useful for analysing the the influence of component properties to circuit response.
 
