@@ -1,6 +1,6 @@
 ### Qucs Project
 * [[Home]]
-* [[Main Page]]
+* [[About]]
 * [[Links]]
 * [[Build Darwin]]
 * [[Build Linux]]
