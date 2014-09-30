@@ -1,5 +1,3 @@
-_Test migration from Sourceforge MediaWiki to Github Wiki (using Markdown and MediaWiki)_
-
 ## Main Wiki page
 
 Page with general information about the Qucs project.
@@ -13,14 +11,6 @@ Page with general information about the Qucs project.
 * [Bug tracker](https://sourceforge.net/p/qucs/_list/tickets)
 * [Download](https://sourceforge.net/projects/qucs/files/)
 
-## Examples
-
-A few examples of simulations using Qucs.
-
-* [[DC Simulation]]
-* [[Time Domain Simulation]]
-* [[Parameter Sweep]]
-
 ## Build 
 
 Qucs can be built and installed in every major distribution.
@@ -29,6 +19,16 @@ Qucs can be built and installed in every major distribution.
 * [[Build Linux]]
 * [[Build Windows]]
 * Build FreeBSD in preparation
+
+## Examples
+
+A few examples of simulations using Qucs.
+
+* [[DC Simulation]]
+* [[Time Domain Simulation]]
+* [[Parameter Sweep]]
+
+
 
 ---
 ### Build old drafts
