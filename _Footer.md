@@ -1,1 +1,1 @@
-[ [[Home]] *|*  [[About]] ]
+[ [[Home]] *|* [[About]] *|* [[Examples]] ]
