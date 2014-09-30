@@ -8,23 +8,23 @@ In the [[DC Simulation]] tutorial it was shown how to setup a schematic includin
 
 In the following figure a circuit schematic is depicted consisting of a generator with an internal resistance of 75<math>\Omega</math> on the left hand side and a resistive load of 50<math>\Omega</math> on the right hand side.
 
-[[Parameter-Sweep/generatorloaddc.png]]
+[[Parameter-Sweep/Generatorloaddc.png]]
 
 The current probe "IProbe" has been taken from the "Components" tab in the "probes" category and the dashed line separating generator and load side and the describing texts are taken from the "paintings" category.
 
 Simulating the schematic gives us 6V at the "out" node and 120mA through the "IProbe" current probe resulting in a power of 720mW on the load side as depicted in the result table below.
 
-[[Parameter-Sweep/matchtab1.png]]
+[[Parameter-Sweep/Matchtab1.png]]
 
 == Adding post-processing equations ==
 
-The user can add computation formulas on a schematic in order to let the simulator perform e.g. such power calculations.  An equation block is inserted on the schematic area using the [[Parameter-Sweep/equation.png]] icon or using the "Insert" menu by activating the "Insert Equation" item.  In order to compute the DC power in the load resistor the following equation is added.
+The user can add computation formulas on a schematic in order to let the simulator perform e.g. such power calculations.  An equation block is inserted on the schematic area using the [[Parameter-Sweep/Equation.png]] icon or using the "Insert" menu by activating the "Insert Equation" item.  In order to compute the DC power in the load resistor the following equation is added.
 
-[[Parameter-Sweep/dcpowereqn.png]]
+[[Parameter-Sweep/Dcpowereqn.png]]
 
 With now setting the load resistors resistance value to R=25<math>\Omega</math> and adding the "DCpower" result to the table we obtain the following diagram.
 
-[[Parameter-Sweep/matchtab2.png]]
+[[Parameter-Sweep/Matchtab2.png]]
 
 As expected we get a higher current and a lower voltage at the load side since we decreased the resistance.  The power decreased also.
 
@@ -34,7 +34,7 @@ With these results at hand it seems that lowering the load resistance increases 
 
 The parameter should be the load resistance value.  Let's name it "Rload" and putting this variable name into the "R" property of the load resistor.  Afterwards place the "Parameter sweep" from the "simulations" category on the schematic as shown in the below figure.
 
-[[Parameter-Sweep/matchingsweep.png]]
+[[Parameter-Sweep/Matchingsweep.png]]
 
 The parameter sweep box in the figure has been setup to
 * sweep the DC simulation "DC1"
@@ -50,7 +50,7 @@ Also another equation block has been placed on the schematic.  It obtains the ma
 
 Once simulated lets look at the voltage, current and power on the load side.  All three quantities are now functions of the "Rload" variable.  It makes sense to display these in a x/y-plot called "Cartesian".  It can be found in the "diagrams" category where also the table can be found.
 
-[[Parameter-Sweep/matchingresult.png]]
+[[Parameter-Sweep/Matchingresult.png]]
 
 As expected in the upper left diagram is shown that voltage continuously increases and in the upper right diagram that current decreases with rising load resistance value.  The DC power has a maximum at 75<math>\Omega</math> of 750mW.
 
@@ -58,9 +58,9 @@ This is not by accident but a concept called "power matching".  The maximum powe
 
 == Working with markers in diagrams ==
 
-Markers in diagrams are a very convenient feature for looking at values in diagrams.  A marker can be placed on a diagrams curve by the [[Parameter-Sweep/marker.png]] icon or using the "Set Marker on Graph" item in the "Insert" menu.  In the below figure the marker has been set to the maximum value of the obtained "DCpower" curve.
+Markers in diagrams are a very convenient feature for looking at values in diagrams.  A marker can be placed on a diagrams curve by the [[Parameter-Sweep/Marker.png]] icon or using the "Set Marker on Graph" item in the "Insert" menu.  In the below figure the marker has been set to the maximum value of the obtained "DCpower" curve.
 
-[[Parameter-Sweep/matchingmarker.png]]
+[[Parameter-Sweep/Matchingmarker.png]]
 
 Double-clicking the marker issues the marker dialog where the user can edit the number notation of the markers displayed values.  By selecting the marker on the schematic and using the arrow keys on keyboard the markers position on the diagrams curve can be easily changed in order to view adjacent values within the curve.
 
