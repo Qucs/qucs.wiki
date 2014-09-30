@@ -1,4 +1,4 @@
-<big>How to setup a time domain simulation.</big>
+= How to setup a time domain simulation =
 
 A simple LC tank circuit is used to demonstrate the usage of the transient simulation box.  Also simple equations are used to predict the expected result and based on these results parameters of time domain simulation are setup.
 
