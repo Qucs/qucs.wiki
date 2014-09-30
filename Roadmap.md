@@ -1,5 +1,12 @@
 ## Qucs Roadmap
 
+This document describes the long term goals of the Qucs project. It should evolve with the user needs and provide focus to the development. This list provides a overview of current and future features. The list presented here is an extension of the original roadmap available in <http://qucs.sourceforge.net/road.html>.
+
+This list should serve as base to track the status of each action point. For each action point an issue/bug ticket shall be created and referenced back here. The pertinent discussion and documentation should be done on the body of each ticket.
+
+The open action points shall be further categorized concerning the difficulty or amount of work as (Easy, Medium, Hard) and priority (0-3, 0 is the highest). See the _Port to Qt4 / Qt5_ for an example.
+
+Tickets will be tracked individually and assigned to milestones leading to stable releases.
 
 ### Stage 1 - Simple GUI and simulator
 
@@ -16,8 +23,8 @@
   * [ ] Harmonic Balance
 * [x] Create data representation, visualizations (diagrams).
 * [x] Implement an easy to use schematic editor.
-* [ ] Port to Qt4 / Qt5.
-  * [ ] Port Qt3Support classes to Qt4.
+* [ ] **(H,0)** Port to Qt4 / Qt5. 
+  * [ ] Port `Qt3Support` classes to Qt4.
   * [ ] Port the current graphics to Qt GraphicsView framework.
 
 
@@ -82,7 +89,7 @@
 * [x] Device model and subcircuit library manager.
 
 
-## Stage 4 - Implementation of industry standard device models.
+### Stage 4 - Implementation of industry standard device models.
 
 * [ ] Implementation of BSIM series.
   * [x] BSIM4
@@ -93,7 +100,7 @@
 * [x] Implementation of EPFL-EKV.
 
 
-## Stage 5 - Design realization, production, verification.
+### Stage 5 - Design realization, production, verification.
 
 * [ ] Layout editor for PCB and chip.
   * [ ] KiCad
