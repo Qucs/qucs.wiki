@@ -1,4 +1,4 @@
-### Qucs Project
+### [[Qucs Project|Home]]
 * [[Home]]
 * [[About]]
 * [[Links]]
