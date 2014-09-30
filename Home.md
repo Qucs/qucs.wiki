@@ -1,3 +1,5 @@
+Welcome to the Qucs wiki!
+
 ## Main Wiki page
 
 Page with general information about the Qucs project.
