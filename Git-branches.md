@@ -15,12 +15,6 @@ Initial attempt to convert the schematic area into using the GraphicsView framew
 
 Ported symbols as GraphicsItem: ground, resistor. 
 
-### qrc_resources
-Add images and icons as resources into the binary application. 
-
-### post-release-0.0.17
-Branch with fixes, created just after the 0.0.17 tag. (delete branch?)
-
 ### roucarb_qucscorecleanup20130717
 
 ### local_complex_20130624
