@@ -1,3 +1,19 @@
+## Qucs repositories:
+
+In this page we should keep a brief overview of what is happening on the development branches.
+
+Currently we maintain two Git repositories:
+ * <https://sourceforge.net/p/qucs/git>
+ * <https://github.com/Qucs/qucs>
+
+The `master` branch is the stable branch. Ideally the `master` branch should be always in sync, in both repositories.
+
+All other branches are feature branches that need to be tested before merging back.
+
+If possible identify the branch along with the main contributor (and in which repository if not in both).
+
+Once feature branches are merged, the enhancement should be listed on the NEWS file, and the branch is removed.
+
 ### master
 This is the main development branch of Qucs.
 
@@ -6,9 +22,6 @@ Finished the removal of Q3PtrList on the Qucs GUI. It can *open* most schematics
 
 ### port-Q3PtrList
 Unfinished attempt to remove Q3PtrlList. (remove this branch?)
-
-### command-line
-Add simple command line options to convert Qucs schematics (.sch) into Qucs netlist.
 
 ### new_GraphicsView
 Initial attempt to convert the schematic area into using the GraphicsView framework.
