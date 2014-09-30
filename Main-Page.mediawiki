@@ -1,4 +1,4 @@
-Visit [http://qucs.sourceforge.net/ Qucs homepage] for more project related
+Visit the [http://qucs.sourceforge.net/ Qucs homepage] for more project related
 information.
 
 == What's Qucs? ==
@@ -22,14 +22,10 @@ Qucs is currently developed under the GNU/Linux OS using the standard autotools 
 
 Qucs is said to be successfully compiled and run on Solaris, NetBSD, FreeBSD, MacOS, Windows and Cygwin... help is needed ! 
 
-== Install ==
-
-[[Download and installation]].  
-
 == License ==
 
 Qucs is released under the GPL license and so it is free for free programmers and users ! 
 
 == Reference ==
 
-Qt® is a registered trademark of Digia Plc and/or its subsidiaries in Finland and other countries. Visit [http://qt-project.org/ here] for further information Qt Project.
+Qt® is a registered trademark of Digia Plc and/or its subsidiaries in Finland and other countries. Visit [http://qt-project.org/ here] for further information on the Qt Project.
