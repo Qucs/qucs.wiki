@@ -1,4 +1,4 @@
-<big>Setting up a simple DC simulation.</big>
+= Setting up a simple DC simulation =
 
 The reader is introduced to project creation, drawing schematics including component placement, wiring and labelling, component property editing, the meaning of the "ground" component, simulation boxes and how to issue a DC simulation.  Also how to display and interprete simulation results.  Using a voltage divider example circuit each necessary action is explained step by step.
 
