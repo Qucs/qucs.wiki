@@ -1,6 +1,6 @@
 = How to sweep design variables =
 
-The example guides the reader through the process of setting up a parameter sweep.  It is especially useful for analysing the the influence of component properties to circuit response.
+The example guides the reader through the process of setting up a parameter sweep.  It is especially useful for analyzing the influence of component properties to circuit response.
 
 == Introduction ==
 
@@ -22,7 +22,7 @@ The user can add computation formulas on a schematic in order to let the simulat
 
 [[Parameter-Sweep/Dcpowereqn.png]]
 
-With now setting the load resistors resistance value to R=25<math>\Omega</math> and adding the "DCpower" result to the table we obtain the following diagram.
+Setting the load resistors resistance value to R=25<math>\Omega</math> and adding the "DCpower" result to the table we obtain the following diagram.
 
 [[Parameter-Sweep/Matchtab2.png]]
 
@@ -48,7 +48,7 @@ Also another equation block has been placed on the schematic.  It obtains the ma
 
 == Evaluating the results ==
 
-Once simulated lets look at the voltage, current and power on the load side.  All three quantities are now functions of the "Rload" variable.  It makes sense to display these in a x/y-plot called "Cartesian".  It can be found in the "diagrams" category where also the table can be found.
+Once simulated let us now look at the voltage, current and power on the load side.  All three quantities are now functions of the "Rload" variable.  It makes sense to display these in a x/y-plot called "Cartesian".  It can be found in the "diagrams" category where also the table can be found.
 
 [[Parameter-Sweep/Matchingresult.png]]
 
@@ -66,9 +66,9 @@ Double-clicking the marker issues the marker dialog where the user can edit the 
 
 == End note ==
 
-Generally spoken parameter sweeps are a very powerful possibility for design analysis, especially when hand-calculation formulaes are not available or device properties unknown.  Resulting waveforms can do visualize component property incluences on circuit performance in a convenient way.
+Parameter sweeps are a very powerful for design analysis, especially when hand-calculation formulas are not available or device properties unknown.  Resulting waveforms help on visualize component property influences on circuit performance in a convenient way.
 
 It can be added that parameter sweeps can be nested.  Defining a second and more sweep variables and setting up parameter sweep boxes to sweep another parameter sweep gets you three and more dimensional simulation data results. Also parameter sweep parameters are not limited to reside in component parameter values, but also in equations.
 
 ----
-Author: Stefan Jahn (2009)
+Original author: Stefan Jahn (2009)
