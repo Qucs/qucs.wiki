@@ -93,4 +93,4 @@ Well, lets have a look at the results finally by pressing "OK" button in the dia
 The 0.5V at the node "divide" we already know by the DC bias calculation.  The current through the voltage source "V1" seems also correct. These voltage source currents are defined to flow from the positive to the negative terminal, hence the negative sign of the current. So we are done with this example.  All unknowns in the single current loop with two nodes are now known.
 
 ----
-Author: Stefan Jahn (2009)
+Original author: Stefan Jahn (2009)
