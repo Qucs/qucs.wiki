@@ -19,7 +19,7 @@ Click on the resistor symbol once and move the mouse to the schematic area.  Mov
 [[DC-Simulation/Tworesistors.png]]
 
 In order to connect both resistors electrically we need wires.  To enter the "wiring" mode press on the
-[[DC-Simulation/wire.png]] icon or Ctrl+E on your keyboard.  The first point of the wire to insert is defined by clicking on the schematic.  The grid snapping helps you to hit the red circles (which are the connection ports of components) exactly.  Click again to define the next point of a wire.  If your last click hit a connection point again, then the "wiring" mode ended up.  Otherwise not and you can continue to wire.  In order to leave the "wiring" mode press ESC on the keyboard.
+[[DC-Simulation/Wire.png]] icon or Ctrl+E on your keyboard.  The first point of the wire to insert is defined by clicking on the schematic.  The grid snapping helps you to hit the red circles (which are the connection ports of components) exactly.  Click again to define the next point of a wire.  If your last click hit a connection point again, then the "wiring" mode ended up.  Otherwise not and you can continue to wire.  In order to leave the "wiring" mode press ESC on the keyboard.
 
 One more note about wiring: While moving the mouse with a wire at hand you will see that you can wire around rectangular corners.  If you feel this is the wrong corner around press right mouse button to change between the corners.  This makes life sometimes easier.
 
