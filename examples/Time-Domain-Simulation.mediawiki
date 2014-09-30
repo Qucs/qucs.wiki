@@ -55,4 +55,4 @@ After the simulation has been started a tabular diagram is used to display the h
 The hand calculation formulaes can be verified to be correct.  In the waveform plot it can be seen that voltage keeps zero as long as the switch is closed up to 1us.  With the switch opened after 1us the LC tank starts oscillating with the precalculated frequency and amplitude.
 
 ----
-Author: Stefan Jahn (2009)
+Original author: Stefan Jahn (2009)
