@@ -72,12 +72,15 @@ Tickets will be tracked individually and assigned to milestones leading to stabl
   * [ ] ngspice
   * [ ] xyce
   * [ ] gnucap
-* [ ] testing infrastructure
+* [ ] test/maintenance infrastructure
   * [x] support for googletest (C++) framework
   * [ ] comprehensive unit test
   * [x] system testing, qucs-test
     * [x] test `qucs` schematic-to-netlist
     * [x] test `qucsator` simulator
+  * [x] Continuous integration (Travis)
+  * [ ] Static analysis (Clang Static Analyzer, Cppcheck)
+  * [ ] Automated C++ code formatting (clang-format)
 * [ ] documentation
   * [x] support for Doxygen
   * [ ] comprehensive C++ code documentation 
