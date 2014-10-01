@@ -56,7 +56,7 @@ Tickets will be tracked individually and assigned to milestones leading to stabl
 * [ ] Use automatic differentiation (ADOL-C, Eigen Auto Diff) on Verilog-AMS interface.
 * [ ] Co-simulation (analog + Verilog/VHDL)
   * [ ] simulator interfaces, VPI, PLI
-* [ ] Interface to high-level programing languages (SWIG)
+* [ ] Interface to high-level programming languages (SWIG) [ [[QEP: SWIG interface]] ]
   * [ ] Python
   * [ ] Octave
 * [ ] Better SPICE compatibility.
