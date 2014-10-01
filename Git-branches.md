@@ -14,28 +14,15 @@ If possible identify the branch along with the main contributor (and in which re
 
 Once feature branches are merged, the enhancement should be listed on the NEWS file, and the branch is removed.
 
-### master
-This is the main development branch of Qucs.
+## Branches
 
-### remove_Qt3PtrList
-Finished the removal of Q3PtrList on the Qucs GUI. It can *open* most schematics. The creation of schematics is deferred as it will need further fixes as the GraphicsView framework is introduced.
-
-### port-Q3PtrList
-Unfinished attempt to remove Q3PtrlList. (remove this branch?)
-
-### new_GraphicsView
-Initial attempt to convert the schematic area into using the GraphicsView framework.
-
-Ported symbols as GraphicsItem: ground, resistor. 
-
-### roucarb_qucscorecleanup20130717
-
-### local_complex_20130624
-Implemenation of matrix calculations using Libeigen3.
-
-### numerical_improvements (Soeren D. Schulze)
-Refactoring Qucs' transient solver into an update-based scheme in order to overcome difficulties with small
-step sizes and (therefore) badly-conditioned Jacobians. 
-
-### qucs-qt3
-This branch is a backup from the old qucs trunk (up to qucs 0.0.16).
+Branch | Status | Description
+---    |---     |----
+master | stable | This is the main development branch of Qucs.
+remove_Qt3PtrList | broken | Exploratory removal of Q3PtrList. It can *open* most schematics
+port-Q3PtrList | broken | Unfinished attempt to remove Q3PtrlList
+new_GraphicsView | - | Proof of concept, port schematic to GraphicsView framework. Ported symbols as GraphicsItem: ground, resistor. 
+roucarb_qucscorecleanup20130717 | - | -
+local_complex_20130624 | - | Implemenation of matrix calculations using Libeigen3.
+numerical_improvements | - | Refactoring Qucs' transient solver into an update-based scheme in order to overcome difficulties with small step sizes and (therefore) badly-conditioned Jacobians. (Soeren D. Schulze)
+qucs-qt3 | - | This branch is a backup from the old qucs trunk (up to qucs 0.0.16).
