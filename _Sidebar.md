@@ -8,6 +8,7 @@
 
 ### [[Development]]
 * [[Roadmap]]
+* [[Qucs Enhancement Proposal]]
 * [[Git branches]]
 * [[Qucs Command Line Tools]]
 
