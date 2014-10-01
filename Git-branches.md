@@ -22,7 +22,6 @@ master | stable | This is the main development branch of Qucs.
 remove_Qt3PtrList | broken | Exploratory removal of Q3PtrList. It can *open* most schematics
 port-Q3PtrList | broken | Unfinished attempt to remove Q3PtrlList
 new_GraphicsView | - | Proof of concept, port schematic to GraphicsView framework. Ported symbols as GraphicsItem: ground, resistor. 
-roucarb_qucscorecleanup20130717 | - | -
-local_complex_20130624 | - | Implemenation of matrix calculations using Libeigen3.
+local_complex_20130624 | - | Implementation of matrix calculations using Libeigen3.
 numerical_improvements | - | Refactoring Qucs' transient solver into an update-based scheme in order to overcome difficulties with small step sizes and (therefore) badly-conditioned Jacobians. (Soeren D. Schulze)
 qucs-qt3 | - | This branch is a backup from the old qucs trunk (up to qucs 0.0.16).
