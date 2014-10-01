@@ -11,7 +11,7 @@ Contribution is welcome, here are some guidelines:
 * **Markdown** is the preferred format.
 * **MediaWiki** is currently used in the examples, as it renders math equations nicely.
 * To organize the pages we use prefixes:
-  * **QEP** (Qucs Enhancement Proposal), for example _QEP: SWIG interface_
+  * **QEP** (Qucs Enhancement Proposal), for example _[QEP: SWIG interface]_
 * Please add new pages to one of the indexing pages.
 
 A brief guide on editing the wiki locally can be found [here](https://github.com/wicketstuff/core/wiki/Editing-Wiki-Locally).
