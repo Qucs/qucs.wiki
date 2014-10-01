@@ -11,4 +11,4 @@ It should:
 ## List of open QEPs
 
 * [[QEP: SWIG interface ]]
-* [[QEp: Verilog-AMS interface ]]
+* [[QEP: Verilog-AMS interface ]]
