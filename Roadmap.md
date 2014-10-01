@@ -5,7 +5,7 @@ This document describes the long term goals of the Qucs project. It should evolv
 This list should serve as base to track the status of each action point. Enhancements can be handled in two ways:
 
 * For simpler enhancements an issue/bug ticket shall be created and referenced back here. The pertinent discussion and documentation should be done on the body of each ticket.
-* For more complex enhancements the [[Qucs Enhancement Proposal]] should be used and reference back here.
+* For more complex enhancements a [[Qucs Enhancement Proposal]] should be created and reference back here.
 
 The open action points shall be further categorized concerning the difficulty or amount of work as (Easy, Medium, Hard) and priority (0-3, 0 is the highest). See the _Port to Qt4 / Qt5_ for an example.
 
