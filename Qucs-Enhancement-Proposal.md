@@ -10,5 +10,6 @@ It should:
 
 ## List of open QEPs
 
-* [[QEP: SWIG interface ]]
-* [[QEP: Verilog-AMS interface ]]
+* [[QEP: SWIG interface]]
+* [[QEP: Verilog-AMS interface]]
+* [[QEP: QGraphicsView]]
