@@ -217,8 +217,11 @@ What remains is the proper registration of loaded classes into the QucsAtor inte
 ---
 
 
-# 6 How to test, build Qucs development branch
+# 6 How to test
 
+Code merged on release 0.0.18. 
+
+TODO
 
 __Tested on:__
 
@@ -226,26 +229,6 @@ __Tested on:__
   * Debian 7.1.0, g++ 4.7.2, bison 2.5, flex 2.5.35
   * Mac OSX 10.8.5, clang++ LLVM version 4.2 (clang-425.0.28)
   * Windows XP, MinGW 4.7 (loader not working, see 5 Caveat)
-
-It is assumed that the [Sourceforge git repo](http://sourceforge.net/p/qucs/git/ci/master/tree/) was cloned into `~/git/qucs`.
-
-Please checkout the branch `dynamic-loader-rebase140211`.
-
-Both Autotools and CMake should work. As the official build system is Autotools it will be updated first.
-
-Then build and install as usual, perhaps into a separated prefix. Something like:
-
-```
-$ cd ~/git/qucs
-$ git pull
-$ git checkout dynamic-loader-rebase140211
-$ cd qucs/qucs-core
-$ ./bootstrap.sh
-$ ./configure --enable-maintainer-mode --prefix=/home/guilherme/local/qucs-dylib
-$ make
-$ make install
-
-```
 
 
 ## Example `va_loader_inverter_prj`
