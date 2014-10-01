@@ -76,7 +76,10 @@ Tickets will be tracked individually and assigned to milestones leading to stabl
     * [x] test `qucs` schematic-to-netlist
     * [x] test `qucsator` simulator
 * [ ] documentation
-
+  * [x] support for Doxygen
+  * [ ] comprehensive C++ code documentation 
+  * [x] tutorials, technical manuals in PDF (LaTex)
+  * [ ] convert LaTex documentation to a format suitable for translation
 
 ### Stage 3 - Support for more design and synthesis tools
 
