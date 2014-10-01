@@ -44,7 +44,7 @@ Tickets will be tracked individually and assigned to milestones leading to stabl
 * [ ] Improvements in the GUI regarding usability and design.
 * [ ] Large signal S-parameter simulation (LSSP) based on harmonic balance.
 * [x] Symbolically defined devices.
-* [x] Verilog-AMS interface.
+* [x] Verilog-AMS interface. [ [[QEP: Verilog-AMS interface]] ]
   * [x] Static, compile time
   * [x] Dynamic, interactive compile and load
   * [ ] Automatic compile and load modules based on annotated schematic/netlist
@@ -56,7 +56,7 @@ Tickets will be tracked individually and assigned to milestones leading to stabl
 * [ ] Use automatic differentiation (ADOL-C, Eigen Auto Diff) on Verilog-AMS interface.
 * [ ] Co-simulation (analog + Verilog/VHDL)
   * [ ] simulator interfaces, VPI, PLI
-* [ ] Interface to high-level programming languages (SWIG) [ [[QEP: SWIG interface]] ]
+* [ ] Interface to high-level programming languages [ [[QEP: SWIG interface]] ]
   * [ ] Python
   * [ ] Octave
 * [ ] Better SPICE compatibility.
