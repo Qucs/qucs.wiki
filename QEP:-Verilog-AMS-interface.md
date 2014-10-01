@@ -84,12 +84,6 @@ Finally, to the actual loading of dynamic modules symbols and properties can tak
 
 # 3 QucsAtor - compile VA module as dynamic library
 
-~~Most of the following is already implemented in the branch `dynamic-loader-rebase140211`.~~
-
-~~See example by the end of this notes.~~
-
-~~Some of the files mentioned below are already placed on the example project located at `~/git/qucs/va_loader_inverter_prj`~~
-
 The dynamic library `[module].{so,dylib,dll}` has to be compiled before launching QucsAtor
 
  * The `VA` is run through `admsXml` with adequate `.xml` files
