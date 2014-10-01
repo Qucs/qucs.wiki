@@ -28,7 +28,7 @@ Tickets will be tracked individually and assigned to milestones leading to stabl
 * [x] Implement an easy to use schematic editor.
 * [ ] **(H,0)** Port to Qt4 / Qt5. 
   * [ ] Port `Qt3Support` classes to Qt4.
-  * [ ] Port the current graphics to Qt GraphicsView framework.
+  * [ ] Port the current graphics to Qt GraphicsView framework, [ [[QEP: QGraphicsView]] ]
 
 
 ### Stage 2 - Implementation of powerful circuit analysis tools
