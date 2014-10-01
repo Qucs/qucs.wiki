@@ -212,12 +212,7 @@ What remains is the proper registration of loaded classes into the QucsAtor inte
 
  * Windows
    * Compiles fine, uses`LoadLibrary`, `FreeLibrary` to handle the dynamic libraries
-   * ~~With MinGW while compiling the dynamic library it is not possible to leave the `factorycreate` and `factorydef` undefined or postpone the resolution to load time (as on Linux/OSX). One need to either create a `.def` file or a `import library` to enable symbol resolution without resorting to static linkage. See [import library](http://stackoverflow.com/questions/17601949/building-a-shared-library-using-gcc-on-linux-and-mingw-on-windows) and [draw example](https://github.com/guitorri/draw) for a test example.~~ Fixed, the library links agains `libqucs`, which has the factories defined.
-
- * ~~Qucs header files and admsXml XML files for Qucs need to be installed~~
-
- * ~~admsXml needs to be installed~~
-
+   * The library links against `libqucs`, which has the factories defined.
 
 ---
 
