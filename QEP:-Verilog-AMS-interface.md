@@ -2,7 +2,7 @@
 
 ```
 Author: Guilherme
-Status: alpha in Qucs 0.0.18
+Status: beta in Qucs 0.0.18
 Created: 13/02/2014
 ```
 
