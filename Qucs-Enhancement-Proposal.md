@@ -12,7 +12,7 @@ It should:
 * draft -- in circulation for discussion, gathering of information, design, early prototype and consensus-building.
 * active -- proposal already in progress, either in separate branch or as alpha, beta feature in master.
 * completed -- proposal implemented and merged back into master.
-* withdraw -- inactivated by the author, might be re-drafted later on.
+* withdraw -- withdrawn by the author, can be re-drafted later.
 
 ## List of QEPs
 
