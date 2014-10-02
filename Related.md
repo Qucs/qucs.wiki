@@ -7,3 +7,5 @@ Links to content related to Qucs:
 * https://github.com/ClemensFMN/QucsPython: Controlling qucs simulations from Python. 
 
 * https://github.com/Valber/qucs2kicad: This (Python) tool convert qucs .sch files to kicad .sch files. [Blog post ](http://crafting.be/2013/11/qucs-alive/#sec-4) (in Russian).
+
+* [scikit-rf](http://scikit-rf-web.readthedocs.org/index.html): Python package for RF/Microwave engineering. 
