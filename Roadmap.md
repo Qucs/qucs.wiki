@@ -108,6 +108,8 @@ Tickets will be tracked individually and assigned to milestones leading to stabl
 * [ ] Implementation of MEXTRAM.
 * [ ] Implementation of VBIC.
 * [x] Implementation of EPFL-EKV.
+* [ ] Implementation of HiSIM
+* [ ] Implementation of IGBJT
 
 
 ### Stage 5 - Design realization, production, verification.
