@@ -41,6 +41,7 @@ Tickets will be tracked individually and assigned to milestones leading to stabl
   * [x] Icarus-Verilog
   * [x] FreeHDL
   * [ ] GHDL
+  * [ ] Verilator
 * [ ] Co-simulation (analog + Verilog/VHDL)
   * [ ] simulator interfaces, VPI, PLI
 * [ ] Improvements in the GUI regarding usability and design.
