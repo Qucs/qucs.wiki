@@ -8,8 +8,14 @@ It should:
  * track relevant issues and pull requests.
  * be reused in the Qucs documentation after completion.
 
+### Proposal states
+* draft -- in circulation for discussion, gathering of information, design, early prototype and consensus-building.
+* active -- proposal already in progress, either in separate branch or as alpha, beta feature in master.
+* completed -- proposal implemented and merged back into master.
+* withdraw -- inactivated by the author, might be re-drafted later on.
+
 ## List of open QEPs
 
-* [[QEP: SWIG interface]]
-* [[QEP: Verilog-AMS interface]]
-* [[QEP: QGraphicsView]]
+* [[QEP: Verilog-AMS interface]] (active)
+* [[QEP: SWIG interface]] (draft)
+* [[QEP: QGraphicsView]] (draft)
