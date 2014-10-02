@@ -49,11 +49,11 @@ Tickets will be tracked individually and assigned to milestones leading to stabl
   * [x] Dynamic, interactive compile and load
   * [ ] Automatic compile and load modules based on annotated schematic/netlist
   * [ ] Command line interface
+  * [ ] Use automatic differentiation (ADOL-C, Eigen Auto Diff) on Verilog-AMS interface.
 * [ ] Use 3rd party libraries (algebra, solvers).
   * [ ] Eigen
   * [ ] KLU
 * [ ] Code parallelization.
-* [ ] Use automatic differentiation (ADOL-C, Eigen Auto Diff) on Verilog-AMS interface.
 * [ ] Co-simulation (analog + Verilog/VHDL)
   * [ ] simulator interfaces, VPI, PLI
 * [ ] Interface to high-level programming languages [ [[QEP: SWIG interface]] ]
