@@ -14,7 +14,7 @@ It should:
 * completed -- proposal implemented and merged back into master.
 * withdraw -- inactivated by the author, might be re-drafted later on.
 
-## List of open QEPs
+## List of QEPs
 
 * [[QEP: Verilog-AMS interface]] (active)
 * [[QEP: SWIG interface]] (draft)
