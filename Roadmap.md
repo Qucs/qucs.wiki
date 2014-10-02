@@ -41,6 +41,8 @@ Tickets will be tracked individually and assigned to milestones leading to stabl
   * [x] Icarus-Verilog
   * [x] FreeHDL
   * [ ] GHDL
+* [ ] Co-simulation (analog + Verilog/VHDL)
+  * [ ] simulator interfaces, VPI, PLI
 * [ ] Improvements in the GUI regarding usability and design.
 * [ ] Large signal S-parameter simulation (LSSP) based on harmonic balance.
 * [x] Symbolically defined devices.
@@ -54,8 +56,6 @@ Tickets will be tracked individually and assigned to milestones leading to stabl
   * [ ] Eigen
   * [ ] KLU
 * [ ] Code parallelization.
-* [ ] Co-simulation (analog + Verilog/VHDL)
-  * [ ] simulator interfaces, VPI, PLI
 * [ ] Interface to high-level programming languages [ [[QEP: SWIG interface]] ]
   * [ ] Python
   * [ ] Octave
@@ -81,7 +81,7 @@ Tickets will be tracked individually and assigned to milestones leading to stabl
   * [x] Continuous integration (Travis)
   * [ ] Static analysis (Clang Static Analyzer, Cppcheck)
   * [ ] Automated C++ code formatting (clang-format)
-* [ ] documentation
+* [ ] Documentation
   * [x] support for Doxygen
   * [ ] comprehensive C++ code documentation 
   * [x] tutorials, technical manuals in PDF (LaTex)
