@@ -9,3 +9,5 @@ Links to content related to Qucs:
 * [qucs2kicad](https://github.com/Valber/qucs2kicad): This (Python) tool convert qucs .sch files to kicad .sch files. [Blog post ](http://crafting.be/2013/11/qucs-alive/#sec-4) (in Russian).
 
 * [scikit-rf](http://scikit-rf-web.readthedocs.org/index.html): Python package for RF/Microwave engineering. 
+
+* [qucs2mat](https://launchpad.net/qucs2mat): This is a small utilities (writen in ADA) that read variables from Qucs data files and save them in a Matlab .mat file. _Note that Qucs has Octave script to read .dat files, and `qucsconv` has the `qucs2mat` feature undocumented._
