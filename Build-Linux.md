@@ -75,6 +75,8 @@ From the terminal
 
 # Build with CMake
 
+Note that the CMake build is mostly functional, however still experimental.
+
 ## Build ADMS
 
 A version of ADMS with CMake build can be found [here](https://github.com/lutherthecat/ADMS)
@@ -85,7 +87,7 @@ A version of ADMS with CMake build can be found [here](https://github.com/luther
 ```
   cd ~/git/qucs-git/qucs
   mkdir build; cd build
-  cmake .. -DCMAKE_INSTALL_PREFIX=/home/`id -un`/local/qucs-cmake
+  cmake .. -DCMAKE_INSTALL_PREFIX=/home/[username]/local/qucs-cmake
   make install
 ```
 
@@ -95,7 +97,7 @@ A version of ADMS with CMake build can be found [here](https://github.com/luther
 ```
   cd ~/git/qucs-git/qucs-core/
   mkdir build; cd build
-  cmake .. -DCMAKE_INSTALL_PREFIX=/home/`id -un`/local/qucs-cmake -DADMSXML=/path/to/admsXml
+  cmake .. -DCMAKE_INSTALL_PREFIX=/home/[username]/local/qucs-cmake -DADMSXML=/path/to/admsXml
   make install
 ```
 
