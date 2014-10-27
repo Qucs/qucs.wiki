@@ -31,7 +31,7 @@ Either (1) clone the Git repository or (2) download a repository snapshot.
 ## Clone repository
 
 ```
-  cd \
+  cd
   mkdir git; cd git
   git clone git://git.code.sf.net/p/qucs/git qucs
 ```
