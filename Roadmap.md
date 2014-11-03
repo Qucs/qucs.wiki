@@ -19,6 +19,7 @@ Tickets will be tracked individually and assigned to milestones leading to stabl
 * [ ] Support for standard types of simulations.
   * [x] DC
   * [x] Transient
+  * [ ] Transient Noise Analysis
   * [x] AC
   * [x] AC Noise
   * [x] S-Parameter
