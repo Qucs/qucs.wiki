@@ -19,4 +19,4 @@ It should:
 * [[QEP: Verilog-AMS interface]] (active)
 * [[QEP: SWIG interface]] (draft)
 * [[QEP: QGraphicsView]] (draft)
-* [[QEP: Enhancement of code structure and software design]](draft)
+* [[QEP: Enhancement of code structure and software design]] (draft)
