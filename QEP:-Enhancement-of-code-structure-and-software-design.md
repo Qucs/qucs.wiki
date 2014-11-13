@@ -15,7 +15,10 @@ The goal of a extensive code refactoring and cleanup is to provide a better desi
 * **Very broard inheritance tree for *Components*.** Components need a deeper class hierarchy, instead of inheriting everything directly from the component class. Introduction of intermediate levels also would reduce code duplication and maintainance issues.
 * **Iteration over composite structures are elaborate.** The parts of which a schematic is composed should implement a *visitor* pattern to ease the countless iterative tasks on the model which arise e.g. during netlist and HDL generation or GUI refreshes.
  * To avoid issues with deeper class hierarchies, the *visitor* may be combined with a *strategy* pattern.
-* **Some parts of the implementation do not reflect modern development techniques.** *Structs* and *Typedefs* should be removed. At least C++11 should be used. This interleaves with the *coding-style* issue. 
+* **Some parts of the implementation do not reflect modern development techniques.** *Structs* and *Typedefs* should be removed. At least C++11 should be used. This interleaves with the *coding-style* issue.
+* **Visibility is mostly *public*.** This contradicts the principle of least visibility and should therefor be changed.
+* **Enumerations are often done via *#define*.** Proper enumerations should be used instead.
+* **A lot of things are in the default namespace.** The namespace structure should be more granular and nothing should be in the default namespace at all.
 
 ## Organisational
 * **No common coding style is agreed upon.**
