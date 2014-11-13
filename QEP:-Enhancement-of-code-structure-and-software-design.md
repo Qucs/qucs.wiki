@@ -1,5 +1,5 @@
 ```
-Author: Fredo Erxleneb
+Author: Fredo Erxleben
 Status: proposed
 Created: 13th November 2014
 ```
