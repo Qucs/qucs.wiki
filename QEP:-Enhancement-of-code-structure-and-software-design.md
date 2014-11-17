@@ -2,6 +2,7 @@
 Author: Fredo Erxleben
 Status: proposed
 Created: 13th November 2014
+Link: [associated github project](https://github.com/fer-rum/qucs-refactoring-proposal)
 ```
 
 # Motivation and Aim
