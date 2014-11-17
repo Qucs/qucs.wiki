@@ -2,8 +2,8 @@
 Author: Fredo Erxleben
 Status: proposed
 Created: 13th November 2014
-Link: [associated github project](https://github.com/fer-rum/qucs-refactoring-proposal)
 ```
+Link to [associated github project](https://github.com/fer-rum/qucs-refactoring-proposal).
 
 # Motivation and Aim
 The current code structure of Qucs has grown organically over the last years. The initial design can not cope with the extensions that were made. Especially the lack of unified coding style and additions made in parallel by differnt people led to a very heterogenous and uncoordinated structure of the project. Further addition will only worsen this situation if the currently stable code is not cleaned and partially redesigned.
