@@ -1,4 +1,4 @@
-# Build Instructions - OS X 10.9.2 - Xcode 5.1 - Qt 4.8.5
+# Build Instructions - OS X 10.9.2 - Xcode 5.1 - Qt 4.8.6
 
 Note:
 
@@ -9,7 +9,8 @@ Note:
 
 * Download from Digia
 
-	* [Qt libraries 4.8.5 for Mac (185 MB)](http://download.qt-project.org/official_releases/qt/4.8/4.8.5/qt-mac-opensource-4.8.5.dmg)
+	* [Qt libraries 4.8.6-1 for Mac (185 MB)](http://download.qt-project.org/official_releases/qt/4.8/4.8.6/qt-opensource-mac-4.8.6-1.dmg)
+
 	
 * Package manager, see details below
   * [Homebrew](http://brew.sh/)
