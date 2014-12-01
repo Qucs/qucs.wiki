@@ -21,7 +21,7 @@ Tested with [Windows 8.1 Enterprise 90-day evaluation version](http://technet.mi
 * We will be using a snapshot release of Qt 4.8.6.
   This version is compiled against the above MinGW 4.8.2.
 
-* Download the latest snapshot/or stable relase if available [http://download.qt-project.org/snapshots/qt/4.8/](http://download.qt-project.org/snapshots/qt/4.8/2014-03-17_517/qt-opensource-windows-x86-mingw482-4.8.6-2014-03-17-517.exe) - 326MB
+* Download the latest snapshot/or stable relase if available [http://download.qt-project.org/official_releases/qt/4.8/4.8.6/] - 326MB
 
 * Execute the installer
  
