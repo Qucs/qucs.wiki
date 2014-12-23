@@ -9,7 +9,7 @@ Created: 23th December 2014
 # Aim
 
 Most of the Qucs documentation is written in LaTex (`qucs-doc`) and HTML (`qucs-help`).
-The aim is to gradually move all the documents to the reStructuredText markup and the Sphinx documentation generator.
+The aim is to gradually move all the documents to the reStructuredText (res) markup and the Sphinx documentation generator.
 
 A few advantages are the following:
 - ease the contributions to the documentation;
@@ -18,8 +18,14 @@ A few advantages are the following:
 - generation of HTML, PDF, LaTex, epub... formats;
 - enable the roles of authors and translators;
 
+# Thinks to keep in mind
 
-# Status
+- The current LaTex documentation need to be converted to reStructuredText. 
+- The Po4a converter might be the entry point followed by Pandoc transformations.
+- It should be possible to generate PDF for each chapters as well as to the whole _book_.
+- Keep the list of AUTHORS, TRANSLATORS
+
+# Current Status
 
 Based on the existing documentation (`qucs-help` and `qucs-doc`) the following classification is proposed.
 
