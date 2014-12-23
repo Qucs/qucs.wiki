@@ -22,7 +22,7 @@ A few advantages are the following:
 
 - The current LaTex documentation need to be converted to reStructuredText. 
 - The Po4a converter might be the entry point followed by Pandoc transformations.
-- It should be possible to generate PDF for each chapters as well as to the whole _book_.
+- It should be possible to generate PDF for each _chapters_ as well as the whole _book_.
 - Keep the list of AUTHORS, TRANSLATORS
 
 # Current Status
