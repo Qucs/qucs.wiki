@@ -11,19 +11,19 @@ Created: 23th December 2014
 Documentation and translation is very important to help users and turn users into contributors. These should be easy to manage and easy to publish in various formats. A good text about documentation can be found here http://docs.writethedocs.org/.
 
 Most of the Qucs documentation is written in LaTex (`qucs-doc`) and HTML (`qucs-help`).
-The aim is to gradually move all the documents to the reStructuredText (res) markup and the Sphinx documentation generator.
+The aim is to gradually move all the documents to the (reStructuredText)[http://docutils.sourceforge.net/rst.html] markup and the (Sphinx)[http://sphinx-doc.org/] documentation generator.
 
 A few advantages are the following:
 - ease the contributions to the documentation;
 - manageable localization (translation) for the documents;
-  - PO files and/or translation services (Transifex)
+  - PO files and/or translation services such as (Transifex)[https://www.transifex.com/]
 - generation of HTML, PDF, LaTex, epub... formats;
 - enable the roles of authors and translators;
 
 # Thinks to keep in mind
 
 - The current LaTex documentation need to be converted to reStructuredText. 
-- The Po4a converter might be the entry point followed by Pandoc transformations.
+- The (Po4a)[https://po4a.alioth.debian.org/] converter might be the entry point followed by (Pandoc)[http://johnmacfarlane.net/pandoc/] transformations.
 - It should be possible to generate PDF for each _chapters_ as well as the whole _book_.
 - Keep the list of AUTHORS, TRANSLATORS
 
@@ -35,7 +35,7 @@ Based on the existing documentation (`qucs-help` and `qucs-doc`) the following c
 - workbook : tutorials, application notes
 - reportbook : reports on particular components, extensions, test/verification reports
 - technical : related to the simulator, general technical information not particular to program implementation.
-- qucs-dev-manual : manual for contributors to the project
+- qucs-dev-manual : guide for contributors to the project
 
 ### qucs-help
 
