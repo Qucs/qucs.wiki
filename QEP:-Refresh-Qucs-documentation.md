@@ -23,7 +23,7 @@ A few advantages are the following:
 
 Based on the existing documentation (`qucs-help` and `qucs-doc`) the following classification is proposed.
 
-- qucs-help : online help
+- qucs-help : online help (_in progress, see below_)
 - workbook : tutorials, application notes
 - reportbook : reports on particular components, extensions, test/verification reports
 - technical : related to the simulator, general technical information not particular to program implementation.
