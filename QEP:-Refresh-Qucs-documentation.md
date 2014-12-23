@@ -14,6 +14,7 @@ The aim is to gradually move all the documents to the reStructuredText markup an
 A few advantages are the following:
 - ease the contributions to the documentation;
 - manageable localization (translation) for the documents;
+  - PO files and/or translation services (Transifex)
 - generation of HTML, PDF, LaTex, epub... formats;
 - enable the roles of authors and translators;
 
