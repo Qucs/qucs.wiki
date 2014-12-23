@@ -22,6 +22,11 @@ A few advantages are the following:
 
 Based on the existing documentation (`qucs-help` and `qucs-doc`) the following classificaion is proposed.
 
+- qucs-help : online help
+- workbook : tutorials, application notes
+- reportbook : reports on particular components, extensions, test/verification reports
+- technical : 
+- qucs-dev-manual
 
 ### qucs-help
 
@@ -48,7 +53,7 @@ Based on the existing documentation (`qucs-help` and `qucs-doc`) the following c
     -  Component Quick Reference
     -  Component Reference
 
-### workbook/tutorial
+### workbook
 
 - info
   - 20 sections, 573 pages
@@ -109,7 +114,7 @@ Based on the existing documentation (`qucs-help` and `qucs-doc`) the following c
   - 16 sections, 264 pages
   - latex
 - audience
-  - This manual is intended for 
+  - This manual is intended as the technical documentation for the simulator. The descriptions are not directly related to the programming of the simulator itself and approach the problems in a pragmatically way. 
 - sections
   - Scattering parameters
   - Noise Waves
