@@ -8,7 +8,7 @@ Created: 23th December 2014
 
 # Aim
 
-Most of the Qucs documentation is writen in LaTex (`qucs-doc`) and HTML (`qucs-help`).
+Most of the Qucs documentation is written in LaTex (`qucs-doc`) and HTML (`qucs-help`).
 The aim is to gradually move all the documents to the reStructuredText markup and the Sphinx documentation generator.
 
 A few advantages are the following:
@@ -20,22 +20,22 @@ A few advantages are the following:
 
 # Status
 
-Based on the existing documentation (`qucs-help` and `qucs-doc`) the following classificaion is proposed.
+Based on the existing documentation (`qucs-help` and `qucs-doc`) the following classification is proposed.
 
 - qucs-help : online help
 - workbook : tutorials, application notes
 - reportbook : reports on particular components, extensions, test/verification reports
-- technical : 
-- qucs-dev-manual
+- technical : related to the simulator, general technical information not particular to program implementation.
+- qucs-dev-manual : manual for contributors to the project
 
 ### qucs-help
 
 - info
   - 11 sections
-  - reSt (sphinx)
+  - **reSt (sphinx)**
 - audience
   - This manual is intended for general users, beginners and advanced. Beginners shall find basic information about usability, features, components, import/export. Advanced users may find it useful as a quick reference or to learn alternative ways of handling Qucs.
-- sections
+- sections (http://guitorri.github.io/qucs-help.github.io/html-en/index.html)
   - Getting Started with Analog Simulations
   - Getting Started with Digital Simulations
   - Getting Started with Optimization
@@ -48,7 +48,7 @@ Based on the existing documentation (`qucs-help` and `qucs-doc`) the following c
   - Installed Files
   - Schematic File Format
 - other
-  - reference manual
+  - reference manual (http://qucs.sourceforge.net/doc/0.0.19/html/index.html)
     -  Component Description
     -  Component Quick Reference
     -  Component Reference
