@@ -1,0 +1,183 @@
+## QEP: Refresh Qucs documentation
+
+```
+Author: Guilherme Brondani Torri
+Status: draft
+Created: 23th December 2014
+```
+
+# Aim
+
+Most of the Qucs documentation is writen in LaTex (`qucs-doc`) and HTML (`qucs-help`).
+The aim is to gradually move all the documents to the reStructuredText markup and the Sphinx documentation generator.
+
+A few advantages are the following:
+- ease the contributions to the documentation;
+- manageable localization (translation) for the documents;
+- generation of HTML, PDF, LaTex, epub... formats;
+- enable the roles of authors and translators;
+
+
+# Status
+
+Based on the existing documentation (`qucs-help` and `qucs-doc`) the following classificaion is proposed.
+
+
+### qucs-help
+
+- info
+  - 11 sections
+  - reSt (sphinx)
+- audience
+  - This manual is intended for general users, beginners and advanced. Beginners shall find basic information about usability, features, components, import/export. Advanced users may find it useful as a quick reference or to learn alternative ways of handling Qucs.
+- sections
+  - Getting Started with Analog Simulations
+  - Getting Started with Digital Simulations
+  - Getting Started with Optimization
+  - Getting Started with Octave Scripts
+  - Short Description of Actions
+  - Working with Subcircuits
+  - Short Description of Mathematical Functions
+  - List of Special Characters
+  - Matching Circuits
+  - Installed Files
+  - Schematic File Format
+- other
+  - reference manual
+    -  Component Description
+    -  Component Quick Reference
+    -  Component Reference
+
+### workbook/tutorial
+
+- info
+  - 20 sections, 573 pages
+  - latex
+  - done
+- audience
+  - Beginners to advanced users looking for recommended ways of using the tools. Each section is self contained in the form of a tutorial or application note.
+- sections
+  - Introduction
+  - General Design Flow
+  - Getting started with Qucs
+  - Understanding RF Data Sheet Parameters
+  - DC Analysis, Parameter Sweep and Device Models
+  - Getting Started with Digital Circuit Simulation
+  - Transient Domain Flip-Flop Models for Mixed-Mode Simulation
+  - Modelling Operational Amplifiers
+  - Modelling the 555 Timer
+  - Qucs Simulation of SPICE Netlists
+  - Biasing a BJT Transistor
+  - BJT Modeling and Verification
+  - Power Amplifier Design
+  - Low Noise Amplifier Design
+  - Microstrip Design
+  - Measurement Expressions Reference Manual
+  - Component, compact device and circuit modelling using symbolic equations
+  - Subcircuit and Verilog-A RF Circuit Simulation Models for Axial and Surface Mounted Resistors
+  - Using Qucs in Textmode
+- extra
+  - PV Cell simulation with QUCS - A generic model of PV Cell: Photovoltaic_Cell_Model_Miguel Pareja.pdf
+
+### reportbook
+
+- info
+  - 14 sections, 263 pages
+  - latex
+- audience
+  - This manual is intended for users and contributors looking for details about nontrivial features, extensions and test/verification reports.
+- sections
+  - Verilog-AMS interface
+  - Verilog-A Modular Macromodel for Operational Amplifiers
+  - Verilog-A Logarithmic Amplifier Macromodel
+  - Verilog-A Macromodel for Resistive Potentiometers
+  - Verilog-A compact device models for GaAs MESFETs
+  - Verilog-A implementation of the EKV v2.6 long and short channel MOSFET models
+  - Compact Verilog-A pn junction photodiode model
+  - SPICE to Qucs conversion: Test File 1
+  - SPICE to Qucs conversion: Test File 2
+  - SPICE to Qucs conversion: Test File 3
+  - SPICE to Qucs conversion: Test File 4
+  - SPICE to Qucs conversion: Test File 5
+  - A Curtice level 1 MESFET model
+- extra
+  - Notes on Constructing Qucs Verilog-A Compact Device Models and Circuit Macromodels: Qucs_Verilog_ANotes.pdf
+
+### technical
+
+- info
+  - 16 sections, 264 pages
+  - latex
+- audience
+  - This manual is intended for 
+- sections
+  - Scattering parameters
+  - Noise Waves
+  - DC Analysis
+  - AC Analysis
+  - AC Noise Analysis
+  - Transient Analysis
+  - Harmonic Balance Analysis
+  - Harmonic Balance Noise Analysis
+  - Linear devices
+  - Non-linear devices
+  - Microstrip components
+  - Coplanar components
+  - Other types of transmission lines
+  - Synthesizing circuits
+  - Mathematical background
+  - Bibliography
+
+### dev-manual
+
+- info
+  - TODO
+  - reSt (Sphinx)
+- audience
+  - This manual is indented for developers whishing to contribute to the QUCS project. It cover aspects of the custom development and workflow.
+- sections
+  - Introduction
+  - Prerequisites
+    -  Qt, flex, bison, ADMS, ...
+  - Source code structure
+  - Qucs suite
+    -  Qucs
+    -  filter
+    -  activefilter
+    -  attenuator
+    -  transcalc
+    -  rescodes
+    -  help
+    -  Qucsator
+    -  Qucsconv
+  - Documentation
+    -  Code documentation Doxygen 
+    -  code style
+  - UI Translation
+    -  Qt Linguist
+  - Programing style
+  - GUI aspects
+    -  UI
+    -  OO
+  - Simulator aspects
+    -  Solver templates
+  - File Formats and Parsers
+    -  netlist
+    -  schematic
+    -  input / output
+  - Component development
+    -  static
+    -  dynamic
+  - APIs
+    -  interfaces
+  - Maintenance
+    -  Git repositories
+    -  Git Worfklow
+    -  Build
+    -  Debug
+    -  continuous integration
+    -  unit test
+    -  qucs-test
+  - Website
+
+
