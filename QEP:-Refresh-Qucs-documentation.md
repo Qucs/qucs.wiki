@@ -8,6 +8,8 @@ Created: 23th December 2014
 
 # Aim
 
+Documentation and translation is very important to help users and turn users into contributors. These should be easy to manage and easy to publish in various formats. A good text about documentation can be found here http://docs.writethedocs.org/.
+
 Most of the Qucs documentation is written in LaTex (`qucs-doc`) and HTML (`qucs-help`).
 The aim is to gradually move all the documents to the reStructuredText (res) markup and the Sphinx documentation generator.
 
