@@ -1,4 +1,4 @@
-### QEP: Qucs compact device modelling with MAPP,ADMS VerilogA models and subcircuits
+### QEP: Qucs compact device modelling with MAPP, ADMS Verilog A models and subcircuits
 
 Author: Mike Brinson
 
