@@ -1,4 +1,4 @@
-**QEP: Qucs compact device modelling with MAPP,ADMS Verilog-A models and subcircuits**
+### QEP: Qucs compact device modelling with MAPP,ADMS Verilog-A models and subcircuits
 
 Author: Mike Brinson
 
@@ -6,18 +6,18 @@ Status: Draft
 
 Created: 29.12.2014
 
-**Background to the proposal**
+## Background to the proposal
 
 This is a proposal which concerns the development of new Qucs device and circuit simulation models based on subcircuits and synthesised code blocks constructed using the recently released Berkeley GPL “Model and Algorithm Prototyping Platform” and the Qucs ADMS/Verilog-A C++ model synthesizer.  Model construction has been a central theme of Qucs development since the original version of the simulation software was published by sourceforge. However, the past approach  has been rather piecemeal, unstructured and often poorly documented.  The work introduced in this proposal will attempt to improve the past device modelling procedures, providing in their place a structured, and well documented, modelling route which should be easily understood by all Qucs user from beginner to advanced model developer.  
  
-**Overall Aims**
+## Overall Aims
 
 1. To introduce a structured procedure for constructing Qucs device and circuit models.
 2. To demonstrate good modelling practice through a number of modelling examples of increasing complexity.
 3. To establish a Qucs standard for the documentation describing device and circuit model properties and 
    application.
 
-**The sequence of the work proposed**
+## The sequence of the work proposed
 
 1. MAPP was originally developed with MATLAB  but should work with Octave. 
    However, initial tests showed that differences in the performance of a number of MATLAB/Octave functions
