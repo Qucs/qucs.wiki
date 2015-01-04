@@ -22,3 +22,4 @@ It should:
 * [[QEP: Enhancement of code structure and software design]] (draft)
 * [[QEP: Qucs schematic simulation with ngspice]] (draft)
 * [[QEP: Qucs compact device modelling with MAPP, ADMS VerilogA and subcircuits]] (draft)
+* [[QEP: Refresh Qucs documentation]] (draft)
