@@ -23,3 +23,4 @@ It should:
 * [[QEP: Qucs schematic simulation with ngspice]] (draft)
 * [[QEP: Qucs compact device modelling with MAPP, ADMS VerilogA and subcircuits]] (draft)
 * [[QEP: Refresh Qucs documentation]] (draft)
+* [[QEP: Porting Qucs to low cost "Pi" style single board computers]] (draft)
