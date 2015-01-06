@@ -36,8 +36,7 @@ This is a proposal which concerns the development of new Qucs device and circuit
    establish confidence in the MAPP/Qucs modelling process.  All example models and simulations will be 
    documented for future reference.
 
-5. Stage 4 will introduce modelling of semiconductor devices.  Again a series of examples and a range of  
-   documentation will report the results from this stage.
+5. Stage 4 will introduce modelling of semiconductor devices. Again a series of examples and a range of documentation will report the results from this stage.
 
 6. At this point in the modelling project the models developed and evaluated by the MAPP software will be 
    converted to Verilog-A code and compiled and tested using the Qucs/ADMS model construction system.  A 
