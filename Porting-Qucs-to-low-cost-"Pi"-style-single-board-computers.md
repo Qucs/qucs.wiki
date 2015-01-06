@@ -1,3 +1,11 @@
+QEP: Qucs compact device modelling with MAPP, ADMS Verilog A models and subcircuits
+
+Author: Mike Brinson
+
+Status: Draft
+
+Created: 
+Background to the proposal
 Recent improvements in the performance of 32 bit and 64 bit ARM CPU architectures and GPU chips have had a significant impact on the number, and availability, of low cost single board computing platforms
 which are suitable for running circuit simulation and other scientific/engineering application software. 
 The "Raspberry Pi" is perhaps the most well known of these very low cost computing devices. 
