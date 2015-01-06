@@ -1,4 +1,4 @@
-###QEP: Qucs compact device modelling with MAPP, ADMS Verilog A models and subcircuits
+###QEP: Porting Qucs to low cost "Pi" style single board computers
 
 Author: Mike Brinson
 
