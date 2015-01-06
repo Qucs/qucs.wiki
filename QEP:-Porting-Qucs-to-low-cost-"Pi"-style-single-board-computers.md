@@ -21,5 +21,5 @@ It is worth noting that Qucs-0.0.17 has been successfully installed on the Raspb
 ##The sequence of the work proposed
 1. Initially, the work will concentrate on porting Qucs to the dual core Banana Pi board. An experimental
 version of Qucs 0.0.18 is now under test. Once testing is complete a report on installing and running
-Qucs on the Banana Pi will be posted on the Qucs web site.
+Qucs on the Banana Pi M1 board will be posted on the Qucs web site.
 2. Future ports of Qucs to ARM based boards will follow as the newer Quad core then Octa core devices become available.
