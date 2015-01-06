@@ -18,3 +18,4 @@
 * [[DC Simulation]]
 * [[Time Domain Simulation]]
 * [[Parameter Sweep]]
+* [[Subcircuit Search Path (Experimental)]]
