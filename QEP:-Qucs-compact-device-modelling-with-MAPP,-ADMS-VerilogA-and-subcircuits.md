@@ -1,10 +1,10 @@
 ### QEP: Qucs compact device modelling with MAPP, ADMS Verilog A models and subcircuits
 
+```
 Author: Mike Brinson
-
 Status: Draft
-
 Created: 29.12.2014
+```
 
 ## Background to the proposal
 
