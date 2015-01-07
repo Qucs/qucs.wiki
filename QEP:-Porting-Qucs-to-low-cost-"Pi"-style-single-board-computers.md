@@ -1,10 +1,10 @@
 ###QEP: Porting Qucs to low cost "Pi" style single board computers
 
+```
 Author: Mike Brinson
-
 Status: Draft
-
 Created: 6.1.2015
+```
 
 ##Background to the proposal
 Recent improvements in the performance of 32 bit and 64 bit ARM CPU architectures and GPU chips have had a significant impact on the number, and availability, of low cost single board computing platforms
