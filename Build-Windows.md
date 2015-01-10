@@ -94,7 +94,7 @@ Either (1) clone the Git repository or (2) download a repository snapshot.
 
 * Launch `C:\MinGW\msys\1.0\msys.bat`
 
-*  run `mount -r  C:/MinGW   /mingw`
+*  run `mount -r  C:/MinGW   /mingw` (you might need to use the long format options style `mount --replace  C:/MinGW   /mingw`)
 
 
 ## Build Qucs GUI (and tools)
