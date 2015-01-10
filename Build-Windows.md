@@ -41,7 +41,7 @@ Tested with [Windows 8.1 Enterprise 90-day evaluation version](http://technet.mi
 
 ## Get pre-compiled `gperf` and `admsXml`
 
-* From the [GnuWin](http://www.gnuwin32.sourcesceforge.net/) project, download [gperf 3.0.1](http://www.gnuwin32.sourceforge.net/packages/gperf.htm)
+* From the [GnuWin](http://www.gnuwin32.sourceforge.net/) project, download [gperf 3.0.1](http://www.gnuwin32.sourceforge.net/packages/gperf.htm)
 
 * From the [NGspice adms how-to](http://ngspice.sourceforge.net/admshowto.html), download [admsXml 2.3.0](http://ngspice.sourceforge.net/adms2/adms-admsXml-Win32-bin.zip)
 
