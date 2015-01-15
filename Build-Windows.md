@@ -180,6 +180,12 @@ From the `cmd` terminal
 
 ---
 
+# Debug
+
+The debug messages on Windows are normally sent to the debugger, not the console. Qucs has a redirection routine to handle the situation (see `qucs/main.cpp` method `qucsMessageOutput`). 
+
+The user has to install the [DebugView](http://technet.microsoft.com/en-us/sysinternals/bb896647.aspx) tool to intercept the debug messages from Qucs. Open DebugView before running Qucs. It should capture the debug messages that are normally printed to the console on Linux/OSX.
+
 # Final notes
 
 * Note that the `CMakeLists.txt` files can be used as projects on the QtCreator IDE. It makes it easier for new contributors.
