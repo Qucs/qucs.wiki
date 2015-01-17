@@ -12,9 +12,11 @@ Tested with [Windows 8.1 Enterprise 90-day evaluation version](http://technet.mi
 
 * Compiler of choice (for Qt 4.8.6) [i686-4.8.2-release-posix-dwarf-rt_v3-rev3.7z](http://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win32/Personal%20Builds/mingw-builds/4.8.2/threads-posix/dwarf/i686-4.8.2-release-posix-dwarf-rt_v3-rev3.7z/download)
 
-* Extract it to `C:\MinGW`
+* Get a tool to extract the compressed file, [7-Zip](http://www.7-zip.org/) for instance.
 
-* Add `C:\MinGW\bin` to the Windows `PATH` environment variable
+* Extract it to `C:\`
+
+* Add `C:\mingw32\bin` to the Windows `PATH` environment variable
 
 ## Qt
 
@@ -25,10 +27,9 @@ Tested with [Windows 8.1 Enterprise 90-day evaluation version](http://technet.mi
 
 * Execute the installer
  
-* When asked, point the Qt installer to the location of MinGW in `C:\MinGW`
+* When asked, point the Qt installer to the location of MinGW in `C:\mingw32`
 
 * Add it to path
-
 
 * Make sure `C:\Qt\4.8.6\bin` is on the `PATH`
 
@@ -48,7 +49,7 @@ Tested with [Windows 8.1 Enterprise 90-day evaluation version](http://technet.mi
 * Extract both packages.
 
 * Locate `gperf.exe` and  `admsXml.exe`.
-* Copy them into `C:\MinGW\bin`.
+* Copy them into `C:\mingw32\bin`.
 
 ---
 
