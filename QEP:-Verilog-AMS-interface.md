@@ -12,6 +12,23 @@ This is proposal about the usage of dynamically compiled Verilog-A devices into 
 
 ---
 
+TODO
+
+The fist alpha release works fine, but many other issues were identified in the process.
+
+These are a few of the issues that need to be addressed.
+
+- [ ] check that the verilog-a module and file have the same name
+- [ ] move from JSON to XML for dynamic loader icon and parameters. Qt4 series has no JSON writer
+- [ ] add a netlist component for building the model, similar to `include hdl somemodel.va` that
+  - kick in the model builder
+  - instruct the simulator to load the model
+- [ ] add a netlist component to load list of model parameters
+- [ ] add a UI component or method to load a list of model parameters
+- [ ] decouple UI and simulator
+- [ ] investigate auto-diff for the derivatives
+
+
 ## 1 Start
 
  * The user has a working has created a nice little project in Qucs
