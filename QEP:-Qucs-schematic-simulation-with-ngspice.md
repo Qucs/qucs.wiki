@@ -43,9 +43,17 @@ The list of supported components:
  * capacitor
  * ac source
  * dc source
- * rectangular source
- * pulse source
+ * CCVS
+ * CCCS
+ * VCVS
+ * VCCS
+ * rectangular pulse source
+ * single pulse source
  * relay
+ * diode
+ * BJT
+ * JFET
+ * MOSFET
 * Rudimental simulation dialog (`dialogs/ngspicesimdialog.cpp`).
 * Ngspice numeric output postprocessor. 
 
