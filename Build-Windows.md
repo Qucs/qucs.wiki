@@ -23,7 +23,7 @@ Tested with [Windows 8.1 Enterprise 90-day evaluation version](http://technet.mi
 * We will be using a snapshot release of Qt 4.8.6.
   This version is compiled against the above MinGW 4.8.2.
 
-* Download the latest snapshot/or stable relase if available [http://download.qt-project.org/official_releases/qt/4.8/4.8.6/] - 326MB
+* Download the latest snapshot/or stable release if available [http://download.qt-project.org/official_releases/qt/4.8/4.8.6/] - 326MB
 
 * Execute the installer
  
@@ -131,7 +131,7 @@ From the MSYS terminal
   /c/qucs-auto/bin/qucs
 ```
 
-* To lauch from Windows Explorer it will be necessary to add a Windows environemnt variable `QUCSDIR=c:\qucs-cmake`.
+* To launch from Windows Explorer it will be necessary to add a Windows environment variable `QUCSDIR=c:\qucs-cmake`.
 
 
 ---
