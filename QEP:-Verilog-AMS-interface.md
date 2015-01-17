@@ -18,6 +18,8 @@ The fist alpha release works fine, but many other issues were identified in the 
 
 These are a few of the issues that need to be addressed.
 
+- [ ] cleanup the `ucs.cpp`
+- [ ] cleanup the vacomponent on the UI.
 - [ ] check that the verilog-a module and file have the same name
 - [ ] move from JSON to XML for dynamic loader icon and parameters. Qt4 series has no JSON writer
 - [ ] add a netlist component for building the model, similar to `include hdl somemodel.va` that
