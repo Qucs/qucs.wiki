@@ -83,19 +83,19 @@ Either (1) clone the Git repository or (2) download a repository snapshot.
 
 * Download and run [mingw-get installer](http://www.mingw.org/wiki/Getting_Started)
   
-* Select `mingw-developer-tool`, apply to install
+* Select `mingw-developer-tool`, _apply changes_ to install
 
-* When asket point to the installation to `C:\MinGW`
+* When asked point to the installation to `C:\mingw32`
   
-* Make sure  `C:\MinGW\bin` is on the Windows `PATH`
+* Make sure  `C:\mingw32\bin` is on the Windows `PATH`
 
-* You might need to include `C:\MinGW\msys\1.0\bin` to path (for flex, bison)
+* You might need to include `C:\mingw32\msys\1.0\bin` to path (for flex, bison)
 
-* Copy `gperf.exe`, `admsXml.exe` into `C:\MinGW\bin`
+* Copy `gperf.exe`, `admsXml.exe` into `C:\mingw\bin`
 
-* Launch `C:\MinGW\msys\1.0\msys.bat`
+* Launch `C:\mingw32\msys\1.0\msys.bat`
 
-*  run `mount -r  C:/MinGW   /mingw` (you might need to use the long format options style `mount --replace  C:/MinGW   /mingw`)
+*  run `mount -r  C:/mingw32   /mingw` (you might need to use the long format options style `mount --replace  C:/mingw32   /mingw`)
 
 
 ## Build Qucs GUI (and tools)
