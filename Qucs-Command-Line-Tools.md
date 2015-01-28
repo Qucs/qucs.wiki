@@ -1,8 +1,22 @@
 ## qucs
 Translate schematic (.sch) into netlist
+
 <pre>
 $qucs -h
-missing
+Usage: qucs [-hv] 
+       qucs -n -i FILENAME -o FILENAME
+       qucs -p -i FILENAME -o FILENAME.[pdf|png|svg|eps] 
+
+  -h, --help     display this help and exit
+  -v, --version  display version information and exit
+  -n, --netlist  convert Qucs schematic into netlist
+  -p, --print    print Qucs schematic to file (eps needs inkscape)
+    --page [A4|A3|B4|B5]         set print page size (default A4)
+    --dpi NUMBER                 set dpi value (default 96)
+    --color [RGB|RGB]            set color mode (default RGB)
+    --orin [portraid|landscape]  set orientation (default portraid)
+  -i FILENAME    use file as input schematic
+  -o FILENAME    use file as output netlist
 </pre>
 
 ## qucsator
@@ -10,7 +24,7 @@ Qucsator is the simulation backend. It is a command line circuit simulator.
 Available options:
 <pre>
 $qucsator
-Usage: /Users/guilherme/local/qucs-master/bin/qucsator [OPTION]...
+Usage: qucsator [OPTION]...
 
   -h, --help     display this help and exit
   -v, --version  display version information and exit
@@ -24,7 +38,7 @@ Usage: /Users/guilherme/local/qucs-master/bin/qucsator [OPTION]...
 ## qucsconv
 <pre>
 $qucsconv
-Usage: /Users/guilherme/local/qucs-master/bin/qucsconv [OPTION]...
+Usage: qucsconv [OPTION]...
 
   -h, --help      display this help and exit
   -v, --version   display version information and exit
@@ -41,21 +55,21 @@ Usage: /Users/guilherme/local/qucs-master/bin/qucsconv [OPTION]...
 ## qucsdigilib
 <pre>
 $qucsdigilib -h
-Usage: /Users/guilherme/local/qucs-master/bin/qucsdigilib &lt;<netlist.txt> &lt;directory> &lt;entity> &lt;library>
+Usage: qucsdigilib &lt;<netlist.txt> &lt;directory> &lt;entity> &lt;library>
 Directory has to contain the file 'netlist.txt'.
 </pre>
 
 ## qucsveri
 <pre>
 $qucsveri -h
-Usage: /Users/guilherme/local/qucs-master/bin/qucsveri &lt;netlist.txt> &lt;output.dat> &lt;time> &lt;directory> &lt;bindirectory> [&lt;convoption>]
+Usage: qucsveri &lt;netlist.txt> &lt;output.dat> &lt;time> &lt;directory> &lt;bindirectory> [&lt;convoption>]
 Directory has to contain the file 'netlist.txt'.
 </pre>
 
 ## qucsdigilib 
 <pre>
 $qucsdigilib
-Usage: /Users/guilherme/local/qucs-master/bin/qucsdigilib &lt;netlist.txt> &lt;directory> &lt;entity> &lt;library>
+Usage: qucsdigilib &lt;netlist.txt> &lt;directory> &lt;entity> &lt;library>
 Directory has to contain the file 'netlist.txt'.
 </pre>
 
