@@ -54,6 +54,7 @@ The list of supported components:
  * BJT
  * JFET
  * MOSFET
+ * Current and voltage probes
 * Rudimental simulation dialog (`dialogs/ngspicesimdialog.cpp`).
 * Ngspice numeric output postprocessor. 
 
