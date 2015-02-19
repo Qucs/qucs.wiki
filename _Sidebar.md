@@ -13,6 +13,7 @@
 * [[Contribution]]
 * [[Git branches]]
 * [[Qucs Command Line Tools]]
+* [[Qucs GSOC 2015 Ideas]]
 
 ### [[Examples]]
 * [[DC Simulation]]
