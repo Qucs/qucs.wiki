@@ -60,3 +60,27 @@ The list of supported components:
 
 You can discuss this feature at <https://github.com/Qucs/qucs/issues/77>. Here you can find screenshots of `ngspice`
 simulation of RCL circuit in action.
+
+### Build instructions
+
+Sources are located on spice4qucs branch of Qucs Github repo here https://github.com/Qucs/qucs/tree/spice4qucs . You need to clone this branch:
+
+~~~
+git clone https://github.com/Qucs/qucs
+cd qucs
+git checkout -b spice4qucs origin/spice4qucs
+~~~
+
+Then you need to rebuild only Qucs-GUI. Qucs-core and qucs-tools are not needed to rebuild. I recommend you to use Linux. MacOS also tested by Xyce developers. You should use CMake build system. Autotools support will be added later. Perform following commands:
+
+~~~
+cd qucs/qucs
+cmake . -B/path_to_build_directory/build_directory
+cd /path_to_build_directory/build_directory
+make
+~~~
+
+Or you can open CMakeLists.txt of QucsGUI with QtCreator and build QucsGUI.
+
+Then run Qucs GUI (qucs binary). Use Simulation->Simulate with Spice to execute Ngspice. Ngspice should be in $PATH environment variable. To specify your own path to Ngspice executable edit line 27 of qucs/qucs/exsimkernels/ngspice.cpp . Xyce (serial) simulation kernel is also supported. 
+
