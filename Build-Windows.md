@@ -119,7 +119,7 @@ Either (1) clone the Git repository or (2) download a repository snapshot.
   make install
 ```
 
-After `install`, remember to copy `amdsXml.exe` also into `C:\qucs-cmake\bin` so it can be used by Qucs.
+After `install`, remember to copy `amdsXml.exe` also into `C:\qucs-auto\bin` so it can be used by Qucs.
 
 
 # Test
@@ -131,7 +131,7 @@ From the MSYS terminal
   /c/qucs-auto/bin/qucs
 ```
 
-* To launch from Windows Explorer it will be necessary to add a Windows environment variable `QUCSDIR=c:\qucs-cmake`.
+* To launch from Windows Explorer it will be necessary to add a Windows environment variable `QUCSDIR=c:\qucs-auto`.
 
 
 ---
