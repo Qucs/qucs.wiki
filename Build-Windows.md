@@ -1,8 +1,10 @@
 
 # Build Instructions - Windows 8.1 - MinGW 4.8.2 - Qt 4.8.6
 
-Tested with [Windows 8.1 Enterprise 90-day evaluation version](http://technet.microsoft.com/en-US/evalcenter/hh699156.aspx?ocid=wc-mscom-ent), installed on a [Virtual box instance](instructions http://betanews.com/2013/10/21/install-windows-8-1-on-oracle-virtualbox/).
+This page contains instructions on how to build and install with the Autotools and CMake build systems.
+The install path can be any of your choice, were we use ``C:\qucs-auto\`` and ``C:\qucs-cmake`` to make a distinction. 
 
+Tested with [Windows 8.1 Enterprise 90-day evaluation version](http://technet.microsoft.com/en-US/evalcenter/hh699156.aspx?ocid=wc-mscom-ent), installed on a [Virtual box instance](instructions http://betanews.com/2013/10/21/install-windows-8-1-on-oracle-virtualbox/).
 
 # Dependencies
 
