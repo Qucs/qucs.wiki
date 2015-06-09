@@ -18,4 +18,4 @@
 #####Add library editor
 #####Libraries sharing (online and via files)
 #####Online libraries database and libraries updater
-#####Existing (e.g. KiCAD) libraries support and Qucs<-->AnyCAD libraries converter.
+#####Existing (e.g. KiCAD) libraries support and Qucs<-->AnyCAD libraries converter
