@@ -2,8 +2,8 @@
 Please do not use the [Qucs issue tracker] (https://github.com/Qucs/qucs/issues) for personal support requests. The [qucs-help mailing list] (https://sourceforge.net/p/qucs/mailman/qucs-help/) and the #qucs IRC channel on chat.freenode.net are better places to get help.
 
 Issues should be used mainly for reporting bugs, namely (reproducible) problems caused by the code in the repository.  
-If you would like to submit a Feature Request please [see below] (#Feature-Requests).  
-If you would like just to change the code formatting or the Qucs GUI appearance please [see below] (#Cosmetic-changes).
+If you would like to submit a Feature Request please [see below] (#feature-requests).  
+If you would like just to change the code formatting or the Qucs GUI appearance please [see below] (#cosmetic-changes).
 
 A bug report should be clear, concise and reproducible:
 - check if the issue or a related one is already reported in the [Qucs GitHub issue tracker] (https://github.com/Qucs/qucs/issues). In this case please comment on the relevant, already-open, issue.
