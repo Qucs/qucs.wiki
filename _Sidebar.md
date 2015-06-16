@@ -11,6 +11,7 @@
 * [[Roadmap]]
 * [[Qucs Enhancement Proposal]]
 * [[Contribution]]
+* [[Submitting Issues]]
 * [[Git branches]]
 * [[Qucs Command Line Tools]]
 * [[Qucs GSOC 2015 Ideas]]
