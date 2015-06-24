@@ -173,6 +173,16 @@ If you just need to replace the last commit, do your modifications, stage the mo
 
 TODO: provide tips about common ways to use git to shuffle commits around and cleanup a branch.
 
+#### Modifying old commits
+If you need to modify old commits, because for example you spotted a typo or some bad formatting there, you can use `git rebase`.  
+If `<base_commit>` is the commit from where you would like to modify, run  
+`git rebase --interactive <base_commit>^`  
+then in the editor, modify `pick` to `edit` for the commit(s) you want to modify.  
+Exiting the editor, `git` will stop at the first commit marked for editing. Make your changes and then commit using  
+`git commit --all --amend --no-edit`  
+this will keep the same commit message used before. Then continue the rebase with   
+`git rebase --continue`  
+
 ### Cherry-pick
 TODO
 
