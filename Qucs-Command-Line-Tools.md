@@ -65,13 +65,13 @@ FORMAT: The input - output format pair should be one of the following:
   mdl         - qucsdata
   qucsdata    - matlab
 
-Report bugs to <qucs-bugs@lists.sourceforge.net>.
+Report bugs to &lt;qucs-bugs@lists.sourceforge.net&gt;.
 </pre>
 
 ## qucsdigilib
 <pre>
 $qucsdigilib -h
-Usage: qucsdigilib &lt;<netlist.txt> &lt;directory> &lt;entity> &lt;library>
+Usage: qucsdigilib &lt;netlist.txt&gt; &lt;directory&gt; &lt;entity&gt; &lt;library&gt;
 Directory has to contain the file 'netlist.txt'.
 </pre>
 
