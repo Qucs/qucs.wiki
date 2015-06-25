@@ -44,12 +44,28 @@ Usage: qucsconv [OPTION]...
   -v, --version   display version information and exit
   -i  FILENAME    use file as input file (default stdin)
   -o  FILENAME    use file as output file (default stdout)
-  -if FORMAT      input data specification (e.g. spice)
-  -of FORMAT      output data specification (e.g. qucs)
+  -if FORMAT      input data specification (see FORMAT below)
+  -of FORMAT      output data specification (see FORMAT below)
   -a, --noaction  do not include netlist actions in the output
   -g  GNDNODE     replace ground node
   -d  DATANAME    data variable specification
   -c, --correct   enable node correction
+
+FORMAT: The input - output format pair should be one of the following:
+  inputformat - outputformat
+  spice       - qucs
+  spice       - qucslib
+  vcd         - qucsdata
+  qucsdata    - csv
+  qucsdata    - touchstone
+  citi        - qucsdata
+  touchstone  - qucsdata
+  csv         - qucsdata
+  zvr         - qucsdata
+  mdl         - qucsdata
+  qucsdata    - matlab
+
+Report bugs to <qucs-bugs@lists.sourceforge.net>.
 </pre>
 
 ## qucsdigilib
