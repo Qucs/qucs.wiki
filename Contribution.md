@@ -206,15 +206,35 @@ To stash only certain files, use the interactive mode
 
 Please make sure that **every commit is compilable**; if any commit is not compilable, the entire pull request will not be accepted (in case you are wondering, the main reason is 'it will break [`git bisect`] (https://git-scm.com/book/en/v2/Git-Tools-Debugging-with-Git)')  
 Before you create the pull request, you can check your contribution using:  
-`git rebase -i root --exec "make"`  
-The root is the hash code or branch name where you start your contribution. If the rebase terminates normally, then there is no compiler error. If there are errors, please fix them.
+`git rebase -i <root> --exec "make"`  
+where `<root>` is the hash code or branch name where you start your contribution. If the rebase terminates normally, then there is no compiler error. If there are errors, please fix them.
 
 Besides, it is strongly recommend that a commit message follows the "50/72 rule":
-* First line should be 50 characters or less
+* First line (the header) should be 50 characters or less
 * Then a blank line
 * Remaining text should be wrapped at 72 characters
 
-One-line messages are fine for small changes.
+One-line messages (i.e. header only) are fine for small changes.
+
+As detailed [here] (https://github.com/torvalds/subsurface/blob/master/README#L87-L114) and [here] (http://chris.beams.io/posts/git-commit/), a good commit message looks like this:
+````
+    A 50 characters or less summary (use the imperative)
+
+    The body of commit message: a few lines of text, explaining things
+    in more detail, possibly giving some background about the issue
+    being fixed, etc etc. The blank line separating the summary from 
+    the body is critical.
+
+    The body of the commit message can be several paragraphs, and please
+    do proper word-wrap and keep columns shorter than about 72 characters
+    or so. That way "git log" will show things nicely even when it's 
+    indented.
+
+    Make sure you explain your solution and why you're doing what you're
+    doing, as opposed to describing what you're doing. Reviewers and your
+    future self can read the patch, but might not understand why a
+    particular solution was implemented.
+````
 
 ## Coding conventions
 At present we **do not** have fixed Coding Conventions to be followed.
