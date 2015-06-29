@@ -24,4 +24,4 @@ It should:
 * [[QEP: Qucs compact device modelling with MAPP, ADMS VerilogA and subcircuits]] (draft)
 * [[QEP: Refresh Qucs documentation]] (draft)
 * [[QEP: Porting Qucs to low cost "Pi" style single board computers]] (draft)
-* [[QEP: Usability-Related-Functionalities]](https://github.com/Qucs/qucs/wiki/Usability-Related-Functionalities-%28to-be-added-or-removed%29)
+* [[QEP: Usability Related Functionalities]] (draft)
