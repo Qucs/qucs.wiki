@@ -37,11 +37,14 @@ with this one can easily implement code that does different things for different
     }
 
 but is still free from netlist language specific code. all you need is to choose your simulator
-   Simulator const* s = getMySimulator(); // or maybe Document->getCurrentSimulator()?
-   Schematic->netlist(s->NetLang(), TextFile(path));
+
+    Simulator const* s = getMySimulator(); // or maybe Document->getCurrentSimulator()?
+    Schematic->netlist(s->NetLang(), TextFile(path));
+
 and this code will then always work.
 
 further, consider you want to simulate. implement the function
+
     OutputData const* Qucsator::getData(Schematic const* s){
        dumpintofile(s);
        startsomeprocess(callbacktoprogressbar(), s);
@@ -49,11 +52,14 @@ further, consider you want to simulate. implement the function
     }
 
 this can now simulate with
-   Simulator const* s = getMySimulator(); // or maybe Document->getCurrentSimulator()?
-   schematic->getResults(s)
+
+    Simulator const* s = getMySimulator(); // or maybe Document->getCurrentSimulator()?
+    schematic->getResults(s)
+
 and this code will then always work.
 
 it will for example still work, if you bypass the dat file parser that won't work for most simulators
+
      OutputData const* Gnucap::getData(Schematic const* s);
         clear();
         run(s);
