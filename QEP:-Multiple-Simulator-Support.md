@@ -1,8 +1,8 @@
 (this is multiple simulator support as in "native support for multiple simulators" not as in "support for another two simulators").
 
-# Basic Concept
+## Basic Concept
 
-(nothing here is very novel or surprising. it's just using C++ in an object oriented fashion, close to the way it is intended)
+(none of this is very novel or surprising. it's just using C++ in an object oriented fashion, close to the way it is intended, c.f. [[QEP: Enhancement of code structure and software design]] for related ideas and pointers)
 
 This QEP introduces a class `Simulator`. This class has an interface for things we want a simulator to do, and all things a simulator *can* do are listed here.
 
