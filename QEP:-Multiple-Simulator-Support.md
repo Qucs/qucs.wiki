@@ -1,5 +1,9 @@
 (this is multiple simulator support as in "native support for multiple simulators" not as in "support for another two simulators").
 
+# Basic Concept
+
+(nothing here is very novel or surprising. it's just using C++ in an object oriented fashion, close to the way it is intended)
+
 This QEP introduces a class `Simulator`. This class has an interface for things we want a simulator to do, and all things a simulator *can* do are listed here.
 
     class Simulator(){
@@ -66,3 +70,13 @@ it will for example still work, if you bypass the dat file parser that won't wor
         return data_wrapper();
      }
 might just do the trick.
+
+**Examples for Simulators**
+* qucsator
+* qucsator (as a shared library)
+* icarus verilog (vvp run time)
+* gnucap
+* gnucap (as a shared library)
+* xyce (does it provide a shared library?!)
+* ngspice (does it provide a functional shared library?)
+* hundreds of commercial simulators (that i do not care about)
