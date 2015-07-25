@@ -1,4 +1,4 @@
-(this is multiple simulator support as in "native support for multiple simulators" not as in "support for another two simulators").
+o(this is multiple simulator support as in "native support for multiple simulators" not as in "support for another two simulators").
 
 ## Basic Concept
 
@@ -44,7 +44,11 @@ but is still free from netlist language specific code. all you need is to choose
     Simulator const* s = getMySimulator(); // or maybe Document->getCurrentSimulator()?
     Schematic->netlist(s->NetLang(), TextFile(path));
 
-and this code will then always work.
+and this code will then always (=independent of the simulator) work.
+
+**NOTE** currently it's not clear whether we need/want a `void Schematic::netlist(NetLang const*, someStreamType&) const` or an independent class NetLister, implementing that function (with the possibility to override/replace stuff).
+
+**NOTE** during the discussion, i noticed that "NetLang" and "NetLister" are misleading names. the infrastructure could also be used to e.g. write out the schematic in the pseudo-xml ".sch" format, or to print to png/ps. this is certainly not "netlisting". maybe "SchematicSerializer" makes a good name for something that implements a NetLister or any of the others mentioned.
 
 further, consider you want to simulate. implement the function
 
