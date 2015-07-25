@@ -9,7 +9,6 @@ This QEP introduces a class `Simulator`. This class has an interface for things 
     class Simulator(){
       public:
         virtual ~Simulator();
-        virtual void doSimulate(Schematic const*) const;
         virtual SimOutputData const* getResults() const;
         virtual SimOutputData const* getBiasPoints() const;
         Props const& properties() const;
