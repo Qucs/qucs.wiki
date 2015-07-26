@@ -46,14 +46,14 @@ Either (1) clone the Git repository or (2) download a repository snapshot.
 ```
   cd ~/git/qucs/qucs
   sh autogen.sh
-  ./configure --enable-maintainer-mode --prefix=/home/local/qucs/
+  ./configure --enable-maintainer-mode --prefix=/home/$(whoami)/local/qucs/
   make install
 ```
 
 ```
   cd ~/git/qucs/qucs-core/
   sh bootstrap.sh
-  ./configure --enable-maintainer-mode --prefix=/home/local/qucs
+  ./configure --enable-maintainer-mode --prefix=/home/$(whoami)/local/qucs
   make install
 ```
 
@@ -62,7 +62,7 @@ Either (1) clone the Git repository or (2) download a repository snapshot.
 From the terminal
 
 ```
-  export QUCSDIR=/home/local/qucs
+  export QUCSDIR=/home/$(whoami)/local/qucs
   ~/local/qucs/bin/qucs
 ```
 
