@@ -80,7 +80,7 @@ A version of ADMS with CMake build can be found [here](https://github.com/luther
 ## Build Qucs GUI (and tools)
 
 ```
-  cd ~/git/qucs-git/qucs
+  cd ~/git/qucs/qucs
   mkdir build; cd build
   cmake .. -DCMAKE_INSTALL_PREFIX=/home/[username]/local/qucs-cmake
   make install
@@ -90,7 +90,7 @@ A version of ADMS with CMake build can be found [here](https://github.com/luther
 
 
 ```
-  cd ~/git/qucs-git/qucs-core/
+  cd ~/git/qucs/qucs-core/
   mkdir build; cd build
   cmake .. -DCMAKE_INSTALL_PREFIX=/home/[username]/local/qucs-cmake -DADMSXML=/path/to/admsXml
   make install
