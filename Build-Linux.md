@@ -44,14 +44,14 @@ Either (1) clone the Git repository or (2) download a repository snapshot.
 # Build with Autotools
 
 ```
-  cd ~/git/qucs-git/qucs
+  cd ~/git/qucs/qucs
   sh autogen.sh
   ./configure --enable-maintainer-mode --prefix=/home/local/qucs/
   make install
 ```
 
 ```
-  cd ~/git/qucs-git/qucs-core/
+  cd ~/git/qucs/qucs-core/
   sh bootstrap.sh
   ./configure --enable-maintainer-mode --prefix=/home/local/qucs
   make install
