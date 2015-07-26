@@ -5,18 +5,13 @@
 
 ```
 sudo apt-get update
-sudo apt-get install build-essential
-sudo apt-get install libqt4-dev libqt4-qt3support
-sudo apt-get install automake libtool gperf flex bison
-sudo apt-get install git
-sudo apt-get install cmake
+sudo apt-get install build-essential libqt4-dev libqt4-qt3support automake libtool gperf flex bison git cmake
 ```
 
 Extra for ADMS compiled with Autotools
 
 ```
-sudo apt-get install libxml2 libxml2-dev
-sudo apt-get install zlib1g zlib1g-dev
+sudo apt-get install libxml2 libxml2-dev zlib1g zlib1g-dev
 sudo cpan -i XML::LibXML
 sudo apt-get install libgd2-xpm-dev
 sudo cpan -f GD
