@@ -103,7 +103,7 @@ A version of ADMS with CMake build can be found [here](https://github.com/luther
 From the terminal
 
 ```
-  export QUCSDIR=home/[username]/local/qucs-cmake
+  export QUCSDIR=/home/[username]/local/qucs-cmake
   ~/local/qucs-cmake/bin/qucs.app/Contents/MacOS/qucs
 ```
 
