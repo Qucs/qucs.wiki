@@ -14,7 +14,7 @@ Extra for ADMS compiled with Autotools
 sudo apt-get install libxml2 libxml2-dev zlib1g zlib1g-dev
 sudo cpan -i XML::LibXML
 sudo apt-get install libgd2-xpm-dev
-sudo cpan -f GD
+sudo apt-get install libgd-perl
 ```
 
 ---
