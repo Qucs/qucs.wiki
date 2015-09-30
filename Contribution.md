@@ -202,6 +202,30 @@ To view the content of the most recent stash, use
 To stash only certain files, use the interactive mode  
 `git stash -p`
 
+### Squashing commits
+
+A pull request has usually several (maybe a lot of) commits. This is perfectly natural, but when the development cycle comes to its end, it is preferred to package all these commits into a single commit. This procedure is called 'squashing' and the steps to follow are: 
+- Use
+`git rebase -i <my-feature-branch>~N`
+to open the last N commits in your default text editor. The content should be something like:
+```
+ pick 415f03d Commit 1
+ pick ce439cc Commit 2
+ pick ca0efde Commit 3
+ pick 9179e94 Commit 4
+```
+- Replace the words `pick` by `squash` (or just `s`) in the commits below the one you want to be the main commit: 
+```
+ pick 415f03d Commit 1 
+ s ce439cc Commit 2
+ s ca0efde Commit 3
+ s 9179e94 Commit 4
+```
+- Save and close the editor. It will automatically open again and there you can edit the final message of the 'composite' commit. 
+- Finally, you have to push these changes to Github:
+`git push origin <my-feature-branch> -f`
+where `-f` forces the pushing action  
+
 ## Rules about commits:
 
 Please make sure that **every commit is compilable**; if any commit is not compilable, the entire pull request will not be accepted (in case you are wondering, the main reason is 'it will break [`git bisect`] (https://git-scm.com/book/en/v2/Git-Tools-Debugging-with-Git)')  
