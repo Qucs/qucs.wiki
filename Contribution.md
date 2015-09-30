@@ -223,7 +223,9 @@ to open the last N commits in your default text editor. The content should be so
 ```
 - Save and close the editor. It will automatically open again and there you can edit the final message of the 'composite' commit. 
 - Finally, you have to push these changes to Github:
-`git push origin <my-feature-branch> -f`
+```
+git push origin <my-feature-branch> -f
+```
 where `-f` forces the pushing action  
 
 ## Rules about commits:
