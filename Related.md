@@ -13,3 +13,5 @@ Links to content related to Qucs:
 * [qucs2mat](https://launchpad.net/qucs2mat): This is a small utilities (writen in ADA) that read variables from Qucs data files and save them in a Matlab .mat file. _Note that Qucs has Octave script to read .dat files, and `qucsconv` has the `qucs2mat` feature undocumented._
 
 * http://www.layouteditor.net/wiki/Qucs
+
+* https://neerajadh.wordpress.com/2015/09/15/vhdl-simulation-using-freehdl-in-linux/
