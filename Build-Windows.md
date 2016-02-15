@@ -42,7 +42,7 @@ git clone https://github.com/Qucs/qucs.git
 ```
 cd qucs 
 ./bootstrap
-QTDIR=/c/msys64/mingw64/ CXX=g++ ./configure
+QTDIR=/c/msys64/mingw64/ ./configure
 make install
 cd ..
 ```
