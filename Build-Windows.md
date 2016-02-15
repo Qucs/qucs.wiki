@@ -1,5 +1,71 @@
+# Build Instructions
 
-# Build Instructions - Windows 8.1 - MinGW 4.8.2 - Qt 4.8.6
+Currently Qucs is built under Windows using the MSYS2 environment and the MinGW compiler.
+(The old build instructions can be found [below](#old-build-instructions---windows-81---mingw-482---qt-486))
+
+## Download MSYS2
+ - Download the latest ``msys2-x86_64`` from https://sourceforge.net/projects/msys2/files/Base/x86_64/ (currently ``msys2-x86_64-20160205.exe``)
+
+- install it in ``C:\msys64``, the default proposed installation directory, and run the shell, as proposed at the end of the installation. The shell can also be started manually, by running ``C:\msys64\mingw64_shell.bat``
+
+## Install the needed packages
+The following commands will be typed in the MSYS2 shell environment.
+
+- set the path using ``export PATH=/usr/local/bin:/usr/bin:/bin`` to be sure to use the MSYS2 tools in case you previously had installed MSYS1
+
+- update the package manager mirrors, ``pacman --noconfirm --sync pacman-mirrors``
+
+- install the compiler, ``pacman -S base-devel mingw-w64-x86_64-toolchain``
+
+- exit and relaunch the ``mingw64_shell.bat``
+
+- install these other packages
+  - ``pacman --noconfirm -S autoconf automake bison flex wget`` (takes some time)
+  - ``pacman --noconfirm -S mingw-w64-x86_64-qt4`` (takes even more time...)
+
+## Donwload and compile ``admsXml``
+
+```
+wget.exe http://sourceforge.net/projects/mot-adms/files/adms-source/2.3/adms-2.3.4.tar.gz
+cd adms-2.3.4
+./configure && make install
+cd ..
+````
+
+## Get the Qucs source code
+Clone the Git repository
+```
+git clone https://github.com/Qucs/qucs.git
+```
+
+## Build the Qucs GUI application
+```
+cd qucs 
+./bootstrap
+QTDIR=/c/msys64/mingw64/ CXX=g++ ./configure
+make install
+cd ..
+```
+Qucs will be installed in ``/usr/local/bin``
+
+run ``qucs -v`` to check it's working correctly
+
+## Build Qucs-core
+```
+cd qucs-core 
+./bootstrap"
+./configure --disable-dependency-tracking --with-mkadms=`which admsXml`
+ make install
+cd ..
+```
+
+the Qucs simulator will be installed in ``/usr/local/bin``
+
+run ``qucsator -v`` to check it's working correctly
+
+---
+
+# OLD Build Instructions - Windows 8.1 - MinGW 4.8.2 - Qt 4.8.6
 
 This page contains instructions on how to build and install with the Autotools and CMake build systems.
 The install path can be any of your choice, here we use ``C:\qucs-auto\`` and ``C:\qucs-cmake`` to make a distinction. 
