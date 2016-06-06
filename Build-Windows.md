@@ -27,6 +27,7 @@ The following commands will be typed in the MSYS2 shell environment.
 
 ```
 wget.exe http://sourceforge.net/projects/mot-adms/files/adms-source/2.3/adms-2.3.4.tar.gz
+tar -xf adms-2.3.4.tar.gz
 cd adms-2.3.4
 ./configure && make install
 cd ..
