@@ -41,7 +41,11 @@ Either (1) clone the Git repository or (2) download a repository snapshot.
 
 ---
 
-# Build with Autotools
+# Build and Install
+
+This information is most likely obsolete or outdated. See the INSTALL and README (or README.md) files contained in the the respective project directories.
+
+## Build with Autotools
 
 ```
   cd ~/git/qucs/qucs
@@ -57,7 +61,7 @@ Either (1) clone the Git repository or (2) download a repository snapshot.
   make install
 ```
 
-# Test
+## Test
 
 From the terminal
 
@@ -68,14 +72,13 @@ From the terminal
 
 ---
 
-# Build with CMake
+## Build with CMake
 
 Note that the CMake build is mostly functional, however still experimental.
 
 ## Build ADMS
 
 A version of ADMS with CMake build can be found [here](https://github.com/lutherthecat/ADMS)
-
 
 ## Build Qucs GUI (and tools)
 
@@ -87,7 +90,6 @@ A version of ADMS with CMake build can be found [here](https://github.com/luther
 ```
 
 ## Build Qucs Core
-
 
 ```
   cd ~/git/qucs/qucs-core/
