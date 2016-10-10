@@ -19,7 +19,7 @@ Note:
 
 ---
 
-# Buid from repository with Autotools
+# Build from repository with Autotools
 
 
 ## Dependencies with Homebrew
