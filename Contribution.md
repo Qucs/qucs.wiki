@@ -9,7 +9,7 @@ There are a number of ways you can contribute to the project:
 - Reporting bugs: little bugs always sneak in, we need people to spot them.
 
 To be up to date with the current Qucs development, please [subscribe to watch] (https://help.github.com/articles/watching-repositories/) the Qucs repository on GitHub and subscribe to the [Qucs mailing lists] (https://sourceforge.net/p/qucs/mailman/). For these latter, you have to be a subscriber to send messages (to avoid spam); attachments are limited to 50KB.  
-Some of the Qucs developers can also sometimes be found on the IRC [`#qucs` channel on `freenode.net`](http://webchat.freenode.net/?channels=qucs)..
+Some of the Qucs developers can also sometimes be found on the IRC [`#qucs` channel on `freenode.net`](http://webchat.freenode.net/?channels=qucs).
 
 To contribute code changes you must become familiar with Git. Git is a version control system that helps people to keep track of the history of changes on files.  
 The Qucs project uses both GitHub and Sourceforce as Git repositories of the source code. This Wiki is hosted on GitHub.  
