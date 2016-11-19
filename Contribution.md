@@ -8,7 +8,8 @@ There are a number of ways you can contribute to the project:
 - Helping to resolve existing issues: verifying existing Bug Reports and testing patches.
 - Reporting bugs: little bugs always sneak in, we need people to spot them.
 
-To be up to date with the current Qucs development, please [subscribe to watch] (https://help.github.com/articles/watching-repositories/) the Qucs repository on GitHub and subscribe to the [Qucs mailing lists] (https://sourceforge.net/p/qucs/mailman/). For these latter, you have to be a subscriber to send messages (to avoid spam); attachments are limited to 50KB.
+To be up to date with the current Qucs development, please [subscribe to watch] (https://help.github.com/articles/watching-repositories/) the Qucs repository on GitHub and subscribe to the [Qucs mailing lists] (https://sourceforge.net/p/qucs/mailman/). For these latter, you have to be a subscriber to send messages (to avoid spam); attachments are limited to 50KB.  
+Some of the Qucs developers can also sometimes be found on the IRC [`#qucs` channel on `freenode.net`](http://webchat.freenode.net/?channels=qucs)..
 
 To contribute code changes you must become familiar with Git. Git is a version control system that helps people to keep track of the history of changes on files.  
 The Qucs project uses both GitHub and Sourceforce as Git repositories of the source code. This Wiki is hosted on GitHub.  
@@ -108,10 +109,23 @@ upstream   https://github.com/Qucs/qucs (push)
 ```
 
 ### Make changes
-Please keep the master branch of your fork 'clean': you should use it only for staying in sync with the upstream repository. See [below] (#update-your-sources) for the commands to use to sync your local master branch with the Qucs repository.  
-Don't commit to master or merge your commits into it. Instead, set up your own branches to work on changes.
+
+After release 0.0.18 the project started to use the Git flow strategy for branching <http://nvie.com/posts/a-successful-git-branching-model/>.
+
+Under this strategy the following branches can be found in the repository:
+
+  - `master`: contains the latest stable release.
+  - `develop`: contains the latest developments or unstable. This should be the base branch of Pull-Requests or contributions.
+  - `release-x.y.z`: are temporary branches being stabilized for a release. To be merged into `master` and removed.
+  - `[other branches]`: are branches with a good reason to be in the main repository (ease collaboration, use CI facilities).
+
+Please keep these branches of your fork 'clean': you should use it only for staying in sync with the upstream repository. See [below] (#update-your-sources) for the commands to use to sync your local branches with the Qucs repository.  
+Don't commit to any of the branches above or merge your commits into them. Instead, set up your own branches to work on changes.
 
 To start making changes
+- Make sure you are on the right branch to use as a starting point for your modifications. Use  
+  `git checkout [branch name]`  
+  to select one of the branches mentioned above. If unsure about which one to use, ask. Anyway, this can be corrected later in case you used the wrong one.
 - Create a new branch for your changes  
   `git checkout -b <my-feature-branch>`  
   where `<my-feature-branch>` is the name of the branch you would like to create. It is arbitrary but try to use a meaningful name.
@@ -154,13 +168,13 @@ How to create a pull request.
 
 ### Update your sources
 
-The Qucs repository (`upstream` as mentioned above) is constantly being updated. It is good practice to always get the latest `master` branch updated before branching of new work: use  
-`git checkout master`  
-to select the master branch, and  
-`git pull upstream master`  
-to sync your local master branch with the main Qucs master branch.  
-There is no real need to keep your master branch on GitHub updated, but if you would like to, just use  
-`git push origin master`  
+The Qucs repository (`upstream` as mentioned above) is constantly being updated. It is good practice to always get the latest updates before branching off new work: use  
+`git checkout [branch name]`  
+to select the the branch of interest (e.g. `develop`), and  
+`git pull upstream [branch name]`  
+to sync your local branch with the Qucs branch.  
+There is no real need to keep your related branch on GitHub updated, but if you would like to, just use  
+`git push origin [branch name]`  
 
 ## More on Git
 ### Rebase
