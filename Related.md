@@ -17,3 +17,5 @@ Links to content related to Qucs:
 * https://neerajadh.wordpress.com/2015/09/15/vhdl-simulation-using-freehdl-in-linux/
 
 * [Mantaro Impedance Calculators](http://www.mantaro.com/resources/impedance-calculator.htm): Could be used to check some of the Transcalc results.
+
+* [RF Utilities V1.2](https://nl.mathworks.com/matlabcentral/fileexchange/22996-rf-utilities-v1-2): These Matlab m-files were originally written to display measured or calculated input impedances. Includes QUCS examples.
