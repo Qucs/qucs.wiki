@@ -15,3 +15,5 @@ Links to content related to Qucs:
 * http://www.layouteditor.net/wiki/Qucs
 
 * https://neerajadh.wordpress.com/2015/09/15/vhdl-simulation-using-freehdl-in-linux/
+
+* [Mantaro Impedance Calculators](http://www.mantaro.com/resources/impedance-calculator.htm): Could be used to check some of the Transcalc results.
