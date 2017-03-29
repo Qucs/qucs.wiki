@@ -73,6 +73,10 @@ See also latest stable [Qucs Portfile](https://trac.macports.org/browser/trunk/d
   sudo port install qt4-mac
   sudo port install libtool
 ```
+For CMake builds, also add
+```
+  sudo port install cmake
+```
 
 ---
 # Get the Qucs source code
@@ -106,7 +110,7 @@ Either (1) clone the Git repository or (2) download a repository snapshot.
 ```
   cd ~/git/qucs/qucs
   sh autogen.sh
-  ./configure --enable-maintainer-mode --prefix=/User/[username]/local/qucs-auto
+  ./configure --enable-maintainer-mode --prefix=/Users/[username]/local/qucs-auto
   make install
 ```
 
@@ -115,7 +119,7 @@ Either (1) clone the Git repository or (2) download a repository snapshot.
 ```
   cd ~/git/qucs/qucs-core/
   sh bootstrap.sh
-  ./configure --enable-maintainer-mode --prefix=/User/[username]/local/qucs-auto
+  ./configure --enable-maintainer-mode --prefix=/Users/[username]/local/qucs-auto
   make install
 ```
 
@@ -133,16 +137,22 @@ From the terminal
 
 # Build from repository with CMake
 
+If using MacPorts, the following must be typed at the terminal:
+
+```
+  export PATH=$PATH:/opt/local/libexec/qt4/bin
+```
+
 ## Build ADMS
 
-A version of ADMS with CMake build can be found [here](https://github.com/lutherthecat/ADMS)
+A version of ADMS with CMake build can be found [here](https://github.com/Qucs/ADMS)
 
 ## Build Qucs GUI (and tools)
 
 ```
   cd ~/git/qucs/qucs
   mkdir build; cd build
-  cmake .. -DCMAKE_INSTALL_PREFIX=/User/[username]/local/qucs-cmake
+  cmake .. -DCMAKE_INSTALL_PREFIX=/Users/[username]/local/qucs-cmake
   make install
 ```
 
@@ -151,7 +161,7 @@ A version of ADMS with CMake build can be found [here](https://github.com/luther
 ```
   cd ~/git/qucs/qucs-core/
   mkdir build; cd build
-  cmake .. -DCMAKE_INSTALL_PREFIX=/User/[username]/local/qucs-cmake -DADMSXML=/path/to/admsXml
+  cmake .. -DCMAKE_INSTALL_PREFIX=/Users/[username]/local/qucs-cmake -DADMSXML=/path/to/admsXml
   make install
 ```
 
@@ -162,7 +172,7 @@ Remember to copy `admsXml` into `~/local/qucs-cmake/bin/`
 From the terminal
 
 ```
-  export QUCSDIR=/User/[username]/local/qucs-cmake
+  export QUCSDIR=/Users/[username]/local/qucs-cmake
   ~/local/qucs-cmake/bin/qucs.app/Contents/MacOS/qucs
 ```
 
