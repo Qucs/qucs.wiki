@@ -140,7 +140,7 @@ From the terminal
 If using MacPorts, the following must be typed at the terminal:
 
 ```
-  export PATH=$PATH:/opt/local/libexec/qt4/bin
+  export PATH=$PATH:/opt/local/libexec/qt4/bin:/opt/local
 ```
 
 ## Build ADMS
