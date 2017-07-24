@@ -176,6 +176,27 @@ to sync your local branch with the Qucs branch.
 There is no real need to keep your related branch on GitHub updated, but if you would like to, just use  
 `git push origin [branch name]`  
 
+### Updating the `qucs-test` submodule
+
+If you added some test to the [qucs-test](https://github.com/Qucs/qucs-test) repository you may want to update the related submodule pointer in the [qucs](https://github.com/Qucs/qucs) repository.
+
+Since `qucs-test` is a submodule of `qucs` it does not point automatically to the latest commit in the `qucs-test` repository but it needs to be manually updated to point to the desired commit in `qucs-test`.
+
+These are the basic steps:
+
+- in a `qucs` repository clone, go to the `qucs-test` submodule directory  
+    `cd qucs-test`
+- update the submodule with the latest content of the `master` branch  
+  `git checkout master`
+- `git pull`
+- go back to the main project  
+  `cd ..`
+- `git add qucs-test`
+- `git commit`
+
+This will update the `qucs-test` submodule pointer to point to the latest commit on the `master` branch of the `qucs-test` repository.
+
+
 ## More on Git
 ### Rebase
 When working with git, one often makes 'checkpoint commits', frequent commits to back up the work but captures the code in an unstable state. During the development, it is perfectly fine to have several commits where you just add some debug messages printout, try a new solution, etc., then other commits which just revert back these changes because you found a better solution. But when you finish your work it's important to clean up your code and leave a clean commit history. This makes easier to review your pull request and to understand the modifications you made.
