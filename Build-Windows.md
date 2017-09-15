@@ -8,6 +8,8 @@ Currently Qucs is built under Windows using the MSYS2 environment and the MinGW 
 
 - install it in ``C:\msys64``, the default proposed installation directory, and run the shell, as proposed at the end of the installation. The shell can also be started manually, by running ``C:\msys64\mingw64_shell.bat``
 
+-- MSYS2 NEEDS to be installed on a NTFS partition.  If its installed at C:\msys64 it should not be a problem.
+
 ## Install the needed packages
 The following commands will be typed in the MSYS2 shell environment.
 
