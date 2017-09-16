@@ -22,7 +22,7 @@ The following commands will be typed in the MSYS2 shell environment.
 - exit and relaunch the ``mingw64_shell.bat``
 
 - install these other packages
-  - ``pacman --noconfirm -S autoconf automake bison flex wget`` (takes some time)
+  - ``pacman --noconfirm -S git`` (takes some time)
   - ``pacman --noconfirm -S mingw-w64-x86_64-qt4`` (takes even more time...)
 
 ## Donwload and compile ``admsXml``
