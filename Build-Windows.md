@@ -56,7 +56,7 @@ run ``qucs -v`` to check it's working correctly
 ## Build Qucs-core
 ```
 cd qucs-core 
-./bootstrap"
+./bootstrap
 ./configure --disable-dependency-tracking --with-mkadms=`which admsXml`
  make install
 cd ..
