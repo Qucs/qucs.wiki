@@ -4,9 +4,9 @@ Currently Qucs is built under Windows using the MSYS2 environment and the MinGW 
 (The old build instructions can be found [below](#old-build-instructions---windows-81---mingw-482---qt-486))
 
 ## Download MSYS2
- - Download the latest ``msys2-x86_64`` from https://sourceforge.net/projects/msys2/files/Base/x86_64/ (currently ``msys2-x86_64-20160205.exe``)
+ - Download the latest ``msys2-x86_64`` from https://sourceforge.net/projects/msys2/files/Base/x86_64/ (currently ``msys2-x86_64-20170918.exe``)
 
-- install it in ``C:\msys64``, the default proposed installation directory, and run the shell, as proposed at the end of the installation. The shell can also be started manually, by running ``C:\msys64\mingw64_shell.bat``
+- install it in ``C:\msys64``, the default proposed installation directory, and run the shell, as proposed at the end of the installation. The shell can also be started manually, by running ``C:\msys64\mingw64.exe``
 
   - MSYS2 NEEDS to be installed on a NTFS partition.  If its installed at ``C:\msys64`` it should not be a problem.
 
@@ -17,21 +17,24 @@ The following commands will be typed in the MSYS2 shell environment.
 
 - update the package manager mirrors, ``pacman --noconfirm --sync pacman-mirrors``
 
-- install the compiler, ``pacman -S base-devel mingw-w64-x86_64-toolchain``
+- install the compiler, ``pacman --noconfirm -S base-devel mingw-w64-x86_64-toolchain``
 
-- exit and relaunch the ``mingw64_shell.bat``
+- exit and relaunch the ``mingw64.exe``
 
 - install these other packages
   - ``pacman --noconfirm -S git`` (takes some time)
   - ``pacman --noconfirm -S mingw-w64-x86_64-qt4`` (takes even more time...)
 
-## Donwload and compile ``admsXml``
+## Note
+Apparently on Windows 10 setting `--prefix=/usr/local` is needed, otherwise the default installation directory is `/mingw64`. It can be omitted for other Windows versions.
+
+## Download and compile ``admsXml``
 
 ```
 wget.exe http://sourceforge.net/projects/mot-adms/files/adms-source/2.3/adms-2.3.4.tar.gz
 tar -xf adms-2.3.4.tar.gz
 cd adms-2.3.4
-./configure && make install
+./configure --prefix=/usr/local && make install
 cd ..
 ````
 
@@ -42,10 +45,11 @@ git clone https://github.com/Qucs/qucs.git
 ```
 
 ## Build the Qucs GUI application
+Building the documentation will be disabled, as it requires a lot of dependencies. Ready-made PDF files for all the Qucs documentation for the current release can be found at https://sourceforge.net/projects/qucs/files/qucs-binary/0.0.19/
 ```
 cd qucs 
 ./bootstrap
-QTDIR=/c/msys64/mingw64/ ./configure
+QTDIR=/c/msys64/mingw64/ ./configure --disable-doc --prefix=/usr/local
 make install
 cd ..
 ```
