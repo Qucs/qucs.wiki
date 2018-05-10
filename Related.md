@@ -20,4 +20,4 @@ Links to content related to Qucs:
 
 * [RF Utilities V1.2](https://nl.mathworks.com/matlabcentral/fileexchange/22996-rf-utilities-v1-2): These Matlab m-files were originally written to display measured or calculated input impedances. Includes QUCS examples.
 
-* [qycs2EQ](https://sourceforge.net/projects/qucs2eq/): Convert from Qucs frequency response dataset to Audacity equalization curve xml.  
+* [qucs2EQ](https://sourceforge.net/projects/qucs2eq/): Convert from Qucs frequency response dataset to Audacity equalization curve xml.  
