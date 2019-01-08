@@ -14,7 +14,7 @@ The proposal is to make all components subclasses of QGraphicsItem and the schem
 
 * ~~There is one branch "new_GraphicsView" on sourceforge git, one at Github  [https://github.com/guitorri/qucs/tree/GraphicsView] which are based on the current qucs source. Components subclass QGraphicsItem, but currently no wries are supported.~~
 
-* In the move to QGraphics Framework we should attempt to clearly separate the logic from the graphics and UI. That would make easier if we decide to change again the graphics in the future. Documentation is also welcome.
+* In the move to QGraphics Framework we should attempt to clearly separate the logic from the graphics and UI. That would make easier if we decide to change again the graphics in the future. Documentation is also welcome. (This is the approach pursued in the "refactor" branch -- felix).
 
 * 2014/03/17 see [https://github.com/Qucs/qucs/tree/QGraphics_test] for a cherry-picked set of commits, rebased on current master.
 
