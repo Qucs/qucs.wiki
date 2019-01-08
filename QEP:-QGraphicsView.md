@@ -7,6 +7,7 @@ Current implementation seems to be rather low-level drawing routines with rather
 
 The proposal is to make all components subclasses of QGraphicsItem and the schematic becomes a QGraphicsScene / QGraphicsView. Wires will be subclasses of QGraphicsItem class as well.
 
+(NB: Making all components subclasses of QGraphicsItem is not a necessity to achieve the above, hence it should not be done. Legacy code should be moved around, out of the way, and made optional, but changed as little as possible.)
 
 ### Status
 
