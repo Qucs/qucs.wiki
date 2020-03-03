@@ -52,6 +52,7 @@ This information is most likely obsolete or outdated. See the INSTALL and README
   sh autogen.sh
   ./configure --enable-maintainer-mode --prefix=/home/$(whoami)/local/qucs/
   make install
+  make check  # to run tests (optional)
 ```
 
 ```
@@ -59,6 +60,7 @@ This information is most likely obsolete or outdated. See the INSTALL and README
   sh bootstrap.sh
   ./configure --enable-maintainer-mode --prefix=/home/$(whoami)/local/qucs
   make install
+  make check  # to run tests (optional)
 ```
 
 ## Test
