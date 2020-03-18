@@ -2,7 +2,7 @@
 
 Note:
 
-* Check [Travis script](https://github.com/Qucs/qucs/blob/develop/.travis.yml) to check how the `develop` branch is being build on every change.
+* Check [Travis script](https://github.com/Qucs/qucs/blob/develop/.travis.yml) to see how the `develop` branch is being build on every change.
 
 ## Debian requisites
 
