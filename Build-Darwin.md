@@ -3,6 +3,7 @@
 Note:
 
 * Apple Xcode and Command Line Tools will be required
+* Check [Travis script](https://github.com/Qucs/qucs/blob/develop/.travis.yml) to check how the `develop` branch is being build on every change.
 
 
 # Install Qt
