@@ -1,5 +1,8 @@
 # Build Instructions - Debian - Qt 4.8.5 - GCC 4.7
 
+Note:
+
+* Check [Travis script](https://github.com/Qucs/qucs/blob/develop/.travis.yml) to check how the `develop` branch is being build on every change.
 
 ## Debian requisites
 
