@@ -1,7 +1,10 @@
 # Build Instructions
 
-Currently Qucs is built under Windows using the MSYS2 environment and the MinGW compiler.
+Note:
+
+* Currently Qucs is built under Windows using the MSYS2 environment and the MinGW compiler.
 (The old build instructions can be found [below](#old-build-instructions---windows-81---mingw-482---qt-486))
+* Check [AppVeyor script](https://github.com/Qucs/qucs/blob/develop/.appveyor.yml) to see how the `develop` branch is being build on every change.
 
 ## Download MSYS2
  - Download the latest ``msys2-x86_64`` from https://sourceforge.net/projects/msys2/files/Base/x86_64/ (currently ``msys2-x86_64-20170918.exe``)
