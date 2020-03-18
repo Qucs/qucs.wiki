@@ -110,7 +110,7 @@ Either (1) clone the Git repository or (2) download a repository snapshot.
 ```
   cd ~/git/qucs/qucs
   sh autogen.sh
-  ./configure --enable-maintainer-mode --prefix=/Users/[username]/local/qucs-auto
+  ./configure --prefix=/Users/[username]/local/qucs-auto
   make install
 ```
 
@@ -119,7 +119,7 @@ Either (1) clone the Git repository or (2) download a repository snapshot.
 ```
   cd ~/git/qucs/qucs-core/
   sh bootstrap.sh
-  ./configure --enable-maintainer-mode --prefix=/Users/[username]/local/qucs-auto
+  ./configure --prefix=/Users/[username]/local/qucs-auto
   make install
 ```
 
