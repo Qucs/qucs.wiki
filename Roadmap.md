@@ -11,12 +11,21 @@ The open action points can be further categorized concerning the difficulty or a
 
 Tickets will be tracked individually and assigned to milestones leading to stable releases.
 
+### Stage 0 - Qt5 support
+
+* [ ] support Qt5
+  * [ ] QgraphicsView [ [[QEP: QGraphicsView]] ]
+  * [ ] mouse actions
+  * [ ] drawings and symbols
+  * [ ] diagrams
+  * [ ] write pdfs
+
 ### Stage 1 - Simple GUI and simulator
 
 * [ ] Support for multiple languages.
   * [x] Means to translate the graphical user interface.
   * [ ] Means to translate the help and manuals.
-* [ ] Support for standard types of simulations.
+* [ ] Controls for standard types of simulations.
   * [x] DC
   * [x] Transient
   * [ ] Transient Noise Analysis
@@ -25,28 +34,15 @@ Tickets will be tracked individually and assigned to milestones leading to stabl
   * [x] S-Parameter
   * [x] S-Parameter Noise
   * [ ] Harmonic Balance
+  * [ ] Transient simulation using convolution for devices defined in the frequency domain.
 * [x] Create data representation, visualizations (diagrams).
 * [x] Implement an easy to use schematic editor.
-* [ ] **(H,0)** Port to Qt4 / Qt5. 
-  * [ ] Port `Qt3Support` classes to Qt4.
-  * [ ] Port schematic to Qt GraphicsView framework, [ [[QEP: QGraphicsView]] ]
-
 
 ### Stage 2 - Implementation of powerful circuit analysis tools
-
-* [ ] EM field simulator.
-  * [ ] openEMS
-  * [ ] FastHenry, FastCap
-* [ ] Transient simulation using convolution for devices defined in the frequency domain.
-* [ ] Digital simulation.
-  * [x] Icarus-Verilog
-  * [x] FreeHDL
-  * [ ] GHDL
-  * [ ] Verilator
 * [ ] Co-simulation (analog + Verilog/VHDL)
   * [ ] simulator interfaces, VPI, PLI
 * [ ] Improvements in the GUI regarding usability and design.
-* [ ] Large signal S-parameter simulation (LSSP) based on harmonic balance.
+* [ ] (qucsator?) Large signal S-parameter simulation (LSSP) based on harmonic balance.
 * [x] Symbolically defined devices.
 * [x] Verilog-AMS interface. [ [[QEP: Verilog-AMS interface]] ]
   * [x] Static, compile time
@@ -54,7 +50,7 @@ Tickets will be tracked individually and assigned to milestones leading to stabl
   * [ ] Automatic compile and load modules based on annotated schematic/netlist
   * [ ] Command line interface
   * [ ] Use automatic differentiation (ADOL-C, Eigen Auto Diff) on Verilog-AMS interface.
-* [ ] Use 3rd party libraries (algebra, solvers).
+* [ ] (qucsator?) Use 3rd party libraries (algebra, solvers).
   * [ ] Eigen
   * [ ] KLU
 * [ ] Code parallelization.
@@ -65,15 +61,22 @@ Tickets will be tracked individually and assigned to milestones leading to stabl
   * [ ] SPICE 2g6, 3f5, PSpice, HSPICE, and XYCE formats
   * [ ] Enable the inclusion of `.model` cards into schematic components and netlist.
 * [ ] Interface to other software tools
-  * [ ] import/export schematic formats
-  * [ ] import/export netlist formats
-  * [ ] import/export data formats
+  * [ ] alternative schematic formats
+  * [ ] alternative netlist formats
+  * [ ] alternative data formats
 * [ ] Efficient data storage
   * [ ] HDF5
-* [ ] Support other simulation engines
+* [ ] Support simulation engines
+  * [x] qucsator
   * [ ] ngspice
   * [ ] xyce
-  * [ ] gnucap
+  * [ ] gnucap (without gnucsator)
+  * [x] Icarus-Verilog
+  * [x] FreeHDL
+  * [ ] GHDL
+  * [ ] Verilator
+  * [ ] openEMS
+  * [ ] FastHenry, FastCap
 * [ ] test/maintenance infrastructure
   * [x] support for googletest (C++) framework
   * [ ] comprehensive unit test
@@ -100,7 +103,7 @@ Tickets will be tracked individually and assigned to milestones leading to stabl
 * [x] Device model and subcircuit library manager.
 
 
-### Stage 4 - Implementation of industry standard device models.
+### Stage 4 - Implementation of (support for?) industry standard device models.
 
 * [ ] Implementation of BSIM series.
   * [x] BSIM4
