@@ -23,3 +23,5 @@ Links to content related to Qucs:
 * [qucs2EQ](https://sourceforge.net/projects/qucs2eq/): Convert from Qucs frequency response dataset to Audacity equalization curve xml.  
 
 * [Qucs-RFlayout](https://github.com/thomaslepoix/) : A tool to produce layouts from Qucs RF schematic (microstrip only for now)
+
+* [New qucs Icon look proposal](https://frhun.de/qucs-icon/preview/) : A refresh on the Qucs icons by Friedrich.
