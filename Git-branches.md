@@ -13,12 +13,14 @@ All other branches are feature branches that need to be tested before merging ba
 If possible identify the branch along with the main contributor (and in which repository if not in both).
 
 Once feature branches are merged, the enhancement should be listed on the NEWS file, and the branch is removed.
+(Some branches are gone, some are missing here. This table seems redundant with the current 'merge request' based development model.)
 
 ## Branches
 
 Branch | Status | Description
 ---    |---     |----
-master | stable | This is the main development branch of Qucs.
+develop | stable | This is the main development branch of Qucs.
+master |         | The release branch
 remove_Qt3PtrList | broken | Exploratory removal of Q3PtrList. It can *open* most schematics
 port-Q3PtrList | broken | Unfinished attempt to remove Q3PtrlList
 new_GraphicsView | - | Proof of concept, port schematic to GraphicsView framework. Ported symbols as GraphicsItem: ground, resistor. 
