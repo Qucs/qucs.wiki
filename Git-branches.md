@@ -26,3 +26,4 @@ local_complex_20130624 | - | Implementation of matrix calculations using Libeige
 numerical_improvements | - | Refactoring Qucs' transient solver into an update-based scheme in order to overcome difficulties with small step sizes and (therefore) badly-conditioned Jacobians. (Soeren D. Schulze)
 qucs-qt3 | - | This branch is a backup from the old qucs trunk (up to qucs 0.0.16).
 tvector2stdvector | unstable | Attempt to make tvector just a thin wrapper for a std::vector as it replicates many std::vector features, and had potential memory leaks (mixing new, delete and malloc etc.). Created by Richard Crozier.
+stale/* | stale | Various incomplete contributions and ideas
