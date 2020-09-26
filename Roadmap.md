@@ -13,10 +13,11 @@ Tickets will be tracked individually and assigned to milestones leading to stabl
 
 ### Stage 0 - Qt5 support
 
-* [ ] support Qt5
+* [ ] support Qt5 (see [[https://github.com/Qucs/qucs/pull/898]])
   * [ ] QgraphicsView [ [[QEP: QGraphicsView]] ]
-  * [ ] mouse actions
-  * [ ] drawings and symbols
+  * [x] mouse actions and undo
+  * [ ] drawings
+  * [x] symbols
   * [ ] diagrams
   * [ ] write pdfs
 
