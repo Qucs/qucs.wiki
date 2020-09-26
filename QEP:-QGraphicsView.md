@@ -2,14 +2,19 @@
 
 The idea is to use the QGraphicsFramework [http://qt-project.org/doc/qt-4.8/graphicsview.html] for drawing schematics. It is a high performance framework, allowing for a higher level of abstraction.
 
-Current implementation seems to be rather low-level drawing routines with rather complicated architecture. Some classes used will not be support by Qt5 anymore => long-term issue to make the code future-proof.
+Current implementation seems to be rather low-level drawing routines with rather complicated architecture, and no separation between a schematic model and graphical representation. Some classes (essentially QScrollview) used will not be support by Qt5 anymore => long-term issue to make the code future-proof.
 
+QGraphicsView and QGraphicsScene implements simple mouse interaction, such as selection and movement. This framework allows for extensions via overrides. Everything shown in the scene is derived from QGraphicsItem. Manipulations of the schematic model can be implemented through QUndoCommand. QundoCommands are created by "User actions", and may be associated to QGraphicsItems keeping track of elements in the SchematicModel.
 
-The proposal is to make all components subclasses of QGraphicsItem and the schematic becomes a QGraphicsScene / QGraphicsView. Wires will be subclasses of QGraphicsItem class as well.
+(old: The proposal is to make all components subclasses of QGraphicsItem and the schematic becomes a QGraphicsScene / QGraphicsView. Wires will be subclasses of QGraphicsItem class as well.)
 
 (NB: Making all components subclasses of QGraphicsItem is not a necessity to achieve the above, hence it should not be done. Legacy code should be moved around, out of the way, and made optional, but changed as little as possible.)
 
 ### Status
+
+* Current work in progress is https://github.com/felix-salfelder/qucs/tree/refactor%2Bqt5. It implements the basic framework for SchematicModel, Symbols, "mouse actions" and an undo stack. It lacks Diagrams.
+
+* There are ready to use svg-based symbols that could be used instead of the ad-hoc Component graphics based on graphics primitives written in C++. https://github.com/damiansimanuk/qucs-qt4. (cf https://frhun.de/qucs-icon/preview/ for alternative looks).
 
 * There is a proof of concept here https://github.com/ClemensFMN/QucsQT5PoC which allows placement of components, connecting them via wires, and exporting the schematic as a netlist. Component attributes (e.g. resistance...) is not implemented; this should be no big issue. What is complicated, though, is the drawing of wires on a grid in a rectangular fashion. It is also unclear how to integrate this standalone approach back into qucs.
 
