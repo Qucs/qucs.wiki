@@ -14,11 +14,11 @@ Tickets will be tracked individually and assigned to milestones leading to stabl
 ### Stage 0 - Qt5 support
 
 * [ ] support Qt5 (see [[https://github.com/Qucs/qucs/pull/898]])
-  * [ ] QgraphicsView [ [[QEP: QGraphicsView]] ]
+  * [x] QgraphicsView [ [[QEP: QGraphicsView]] ]
   * [x] mouse actions and undo
   * [ ] drawings
-  * [x] symbols
-  * [ ] diagrams
+  * [x] symbols (components and wires)
+  * [ ] other elements (diagrams, simulationcommands, labels)
   * [ ] write pdfs
 
 ### Stage 1 - Simple GUI and simulator
