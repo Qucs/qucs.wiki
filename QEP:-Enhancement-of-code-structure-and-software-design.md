@@ -17,7 +17,7 @@ The goal of a extensive code refactoring and cleanup is to provide a better desi
 * **Iteration over composite structures are elaborate.** The parts of which a schematic is composed should implement a *visitor* pattern to ease the countless iterative tasks on the model which arise e.g. during netlist and HDL generation or GUI refreshes.
  * To avoid issues with deeper class hierarchies, the *visitor* may be combined with a *strategy* pattern.
 * **Some parts of the implementation do not reflect modern development techniques.** *Structs* and *Typedefs* should be removed. At least C++11 should be used. This interleaves with the *coding-style* issue.
-* **Visibility is mostly *public*.** This contradicts the principle of least visibility and should therefor be changed.
+* **Visibility is mostly *public*.** This contradicts the principle of least visibility and must therefore be changed.
 * **Enumerations are often done via *#define*.** Proper types (e.g. enumerations) should be used instead.
 * **A lot of things are in the default namespace.** The namespace structure should be more granular and nothing should be in the default namespace at all.
 * **Const Correctness** Mutable pointers to random instances passed around for external modification is hard to track down and error prone. Interfaces without proper constness decorators are sometimes hard to understand. Const correctness should be implemented whenever code is modified.
@@ -35,7 +35,7 @@ The goal of a extensive code refactoring and cleanup is to provide a better desi
 ### Initial steps
 The earlier improvements on the source code start, the less work there will be. Any ongoing task should be completed and no new task started. From then on the current functionality of Qucs will be frozen. After refactoring, this functionality level should still be achieved.
 
-At this time, a target design and coding style should be agreed upon.
+At this time, a target design and coding style could be agreed upon.
 
 ### During refinement
 Refinement should take place in a dedicated branch. During refinement, no new features must be added.
