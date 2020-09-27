@@ -1,14 +1,16 @@
 ```
 Author: Fredo Erxleben
-Status: proposed
+Status: WIP
 Created: 13th November 2014
+Updated: Felix (2016-2020)
 ```
 Link to [associated github project](https://github.com/fer-rum/qucs-refactoring-proposal).
+[Work in progress](https://github.com/qucs/qucs/pulls/898).
 
 # Motivation and Aim
 The current code structure of Qucs has grown organically over the last years. The initial design can not cope with the extensions that were made. Especially the lack of unified coding style and additions made in parallel by differnt people led to a very heterogenous and uncoordinated structure of the project. Further addition will only worsen this situation if the currently stable code is not cleaned and partially redesigned.
 
-The goal of a extensive code refactoring and cleanup is to provide a better designed basis for future additions, allow a better maintainance and make it easier for new developers to get familiar with Qucs.
+The goal of a extensive code refactoring and cleanup is to provide a basis for future independent additions, allow a better maintainance and make it easier for new developers to get familiar with Qucs.
 
 # Issues and proposed solutions
 ## Design
