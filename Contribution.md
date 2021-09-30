@@ -8,27 +8,27 @@ There are a number of ways you can contribute to the project:
 - Helping to resolve existing issues: verifying existing Bug Reports and testing patches.
 - Reporting bugs: little bugs always sneak in, we need people to spot them.
 
-To be up to date with the current Qucs development, please [subscribe to watch] (https://help.github.com/articles/watching-repositories/) the Qucs repository on GitHub and subscribe to the [Qucs mailing lists] (https://sourceforge.net/p/qucs/mailman/). For these latter, you have to be a subscriber to send messages (to avoid spam); attachments are limited to 50KB.  
+To be up to date with the current Qucs development, please [subscribe to watch](https://help.github.com/articles/watching-repositories/) the Qucs repository on GitHub and subscribe to the [Qucs mailing lists](https://sourceforge.net/p/qucs/mailman/). For these latter, you have to be a subscriber to send messages (to avoid spam); attachments are limited to 50KB.  
 Some of the Qucs developers can also sometimes be found on the IRC [`#qucs` channel on `freenode.net`](http://webchat.freenode.net/?channels=qucs).
 
 To contribute code changes you must become familiar with Git. Git is a version control system that helps people to keep track of the history of changes on files.  
 The Qucs project uses both GitHub and Sourceforce as Git repositories of the source code. This Wiki is hosted on GitHub.  
-If you do not yet have a GitHub account, [create one] (https://github.com/join). With an account you can start participating in the Qucs development, fork projects, create issues, comment on existing issues, edit the public Wikis.  
-New contributors are advised to read the GitHub guide [Contributing to a Project] (https://guides.github.com/activities/contributing-to-open-source/#contributing) and become familiar with the GitHub **pull request** mechanism used to sending code changes between developers. 
+If you do not yet have a GitHub account, [create one](https://github.com/join). With an account you can start participating in the Qucs development, fork projects, create issues, comment on existing issues, edit the public Wikis.  
+New contributors are advised to read the GitHub guide [Contributing to a Project](https://guides.github.com/activities/contributing-to-open-source/#contributing) and become familiar with the GitHub **pull request** mechanism used to sending code changes between developers. 
 
 
 ## Contributing code:
 
-**IMPORTANT**: By submitting your contribution, you agree to license your code under the [GPLv2+] (https://www.gnu.org/licenses/old-licenses/gpl-2.0.txt) license used by Qucs
+**IMPORTANT**: By submitting your contribution, you agree to license your code under the [GPLv2+](https://www.gnu.org/licenses/old-licenses/gpl-2.0.txt) license used by Qucs
 
-Please ask first on the [qucs-devel mailing list] (https://sourceforge.net/p/qucs/mailman/qucs-devel/) before embarking on any significant pull request (e.g. implementing new features, refactoring code), otherwise you risk spending a lot of time working on something that the project developers might not want to merge into the project.
+Please ask first on the [qucs-devel mailing list](https://sourceforge.net/p/qucs/mailman/qucs-devel/) before embarking on any significant pull request (e.g. implementing new features, refactoring code), otherwise you risk spending a lot of time working on something that the project developers might not want to merge into the project.
 
-If you would like to work on a currently un-assigned GitHub issue, feel free to grab it and ask any clarifying questions needed commenting on that issue. If there is an issue you'd like to work on that's assigned and stagnant, please ping the assignee and finally [qucs-devel] (https://sourceforge.net/p/qucs/mailman/qucs-devel/). before taking over ownership for the issue.
+If you would like to work on a currently un-assigned GitHub issue, feel free to grab it and ask any clarifying questions needed commenting on that issue. If there is an issue you'd like to work on that's assigned and stagnant, please ping the assignee and finally [qucs-devel](https://sourceforge.net/p/qucs/mailman/qucs-devel/). before taking over ownership for the issue.
 
-If you are new to GitHub, [see below] (#workflow) for a detailed typical workflow.
+If you are new to GitHub, [see below](#workflow) for a detailed typical workflow.
 
 To submit your contribution please send a GitHub Pull Request with a clear list of what you've done. Please thoroughly test your changes before submitting; that means not only checking that your modifications fix the bug or enable the new feature you were targeting but also that no side effects or additional bugs were introduced.   
-If you made changes to the Qucs simulator (`qucsator`) in `qucs-core` make sure that the test suite in [`qucs-test`] (https://github.com/Qucs/qucs-test) still runs without errors.  
+If you made changes to the Qucs simulator (`qucsator`) in `qucs-core` make sure that the test suite in [`qucs-test`](https://github.com/Qucs/qucs-test) still runs without errors.  
 For changes to the GUI there is no automated test suite available; please spend some time checking your change for any side effect.
 
 
@@ -51,12 +51,12 @@ The typical workflow to contribute code changes on GitHub is
 
 All these steps are detailed below; we assume here you are at least a little familiar with the Git philosophy and terminology. 
 
-###Get a copy of the source code
+### Get a copy of the source code
 
 To start making changes to the code, you will need to have a copy of it on your computer. This can be done by cloning the main Qucs repository directly or by cloning your *fork* created on GitHub.  
-In the following, the remote repository of your fork will be called `origin`, while the main Qucs remote repository will be named `upstream`, as done in the GitHub documentation on [how to fork a repository] (https://help.github.com/articles/fork-a-repo/) and the [GitHub Glossary page] (https://help.github.com/articles/github-glossary/).
+In the following, the remote repository of your fork will be called `origin`, while the main Qucs remote repository will be named `upstream`, as done in the GitHub documentation on [how to fork a repository](https://help.github.com/articles/fork-a-repo/) and the [GitHub Glossary page](https://help.github.com/articles/github-glossary/).
 
-If you have already cloned the Qucs repository directly, without creating a fork, see [below] (#you-already-cloned-the-qucs-repository). Otherwise follow these steps:
+If you have already cloned the Qucs repository directly, without creating a fork, see [below](#you-already-cloned-the-qucs-repository). Otherwise follow these steps:
   - log into your GitHub account and browse to the [Qucs repository](https://github.com/Qucs/qucs)
   - press the _Fork_ button to create your fork.
   - now you need to clone your fork on your computer: type  
@@ -119,7 +119,7 @@ Under this strategy the following branches can be found in the repository:
   - `release-x.y.z`: are temporary branches being stabilized for a release. To be merged into `master` and removed.
   - `[other branches]`: are branches with a good reason to be in the main repository (ease collaboration, use CI facilities).
 
-Please keep these branches of your fork 'clean': you should use it only for staying in sync with the upstream repository. See [below] (#update-your-sources) for the commands to use to sync your local branches with the Qucs repository.  
+Please keep these branches of your fork 'clean': you should use it only for staying in sync with the upstream repository. See [below](#update-your-sources) for the commands to use to sync your local branches with the Qucs repository.  
 Don't commit to any of the branches above or merge your commits into them. Instead, set up your own branches to work on changes.
 
 To start making changes
@@ -151,7 +151,7 @@ To start making changes
 
 - Commit your changes.  
   `git commit`  
-  Please see below for general [Rules about commits] (#rules-about-commits).
+  Please see below for general [Rules about commits](#rules-about-commits).
 
 
 ### Publish your changes
@@ -164,7 +164,7 @@ How to create a pull request.
 
 - Create a pull request. Log into GitHub and go to your fork. Locate the newly created branch. Press the button or link _Pull Request_ on the top, besides the name of the branch. You will be given the option to review the pull request. Press the green button to _Create Pull Request_ the Qucs project will receive your changes to be reviewed by the maintainers. 
 
-- Followup. Your Pull Request will be accepted or a reviewer will add comments to it. In case changes are needed, keep on modifying, committing and pushing to your branch `<my-feature-branch>`. The pull request will be updated automatically. You may be requested to *rebase* and/or *squash* your commits; see [below] (#more-on-git) for a quick guide about this.
+- Followup. Your Pull Request will be accepted or a reviewer will add comments to it. In case changes are needed, keep on modifying, committing and pushing to your branch `<my-feature-branch>`. The pull request will be updated automatically. You may be requested to *rebase* and/or *squash* your commits; see [below](#more-on-git) for a quick guide about this.
 
 ### Update your sources
 
@@ -201,7 +201,7 @@ This will update the `qucs-test` submodule pointer to point to the latest commit
 ### Rebase
 When working with git, one often makes 'checkpoint commits', frequent commits to back up the work but captures the code in an unstable state. During the development, it is perfectly fine to have several commits where you just add some debug messages printout, try a new solution, etc., then other commits which just revert back these changes because you found a better solution. But when you finish your work it's important to clean up your code and leave a clean commit history. This makes easier to review your pull request and to understand the modifications you made.
 To do this, you take all the commits you've made on your branch and squash them into just a few commits - possibly just one, for simple modifications.
-Please check [this guide] (https://help.github.com/articles/about-git-rebase/) to see how that works. As noted above, if you rewrite existing commits, you will need to use `--force` to update your remote.
+Please check [this guide](https://help.github.com/articles/about-git-rebase/) to see how that works. As noted above, if you rewrite existing commits, you will need to use `--force` to update your remote.
 
 If you just need to replace the last commit, do your modifications, stage the modified files as usual, then use
 `git commit --amend`
@@ -265,7 +265,7 @@ where `-f` forces the pushing action
 
 ## Rules about commits:
 
-Please make sure that **every commit is compilable**; if any commit is not compilable, the entire pull request will not be accepted (in case you are wondering, the main reason is 'it will break [`git bisect`] (https://git-scm.com/book/en/v2/Git-Tools-Debugging-with-Git)')  
+Please make sure that **every commit is compilable**; if any commit is not compilable, the entire pull request will not be accepted (in case you are wondering, the main reason is 'it will break [`git bisect`](https://git-scm.com/book/en/v2/Git-Tools-Debugging-with-Git)')  
 Before you create the pull request, you can check your contribution using:  
 `git rebase -i <root> --exec "make"`  
 where `<root>` is the hash code or branch name where you start your contribution. If the rebase terminates normally, then there is no compiler error. If there are errors, please fix them.
@@ -277,7 +277,7 @@ Besides, it is strongly recommend that a commit message follows the "50/72 rule"
 
 One-line messages (i.e. header only) are fine for small changes.
 
-As detailed [here] (https://github.com/torvalds/subsurface/blob/master/README#L87-L114) and [here] (http://chris.beams.io/posts/git-commit/), a good commit message looks like this:
+As detailed [here](https://github.com/torvalds/subsurface/blob/master/README#L87-L114) and [here](http://chris.beams.io/posts/git-commit/), a good commit message looks like this:
 ````
     A 50 characters or less summary (use the imperative)
 
@@ -302,5 +302,5 @@ At present we **do not** have fixed Coding Conventions to be followed.
 
 While we recognize that it will be good to have a uniform coding style, currently (June, 2015) our focus is **not** on this topic. Please refrain from altering the coding style of any section you did not have to modify anyway to fix a bug or add an agreed feature. This includes also altering newlines and spaces around. When adding new code, try to comply with the style of the surrounding code or - if you really can't stand it - use your own. Eventually, we *will* have code conventions and all the code will be reformatted, one day.
 
-To quote from [opengovernment] (https://github.com/opengovernment/opengovernment/blob/master/CONTRIBUTING.md):  
+To quote from [opengovernment](https://github.com/opengovernment/opengovernment/blob/master/CONTRIBUTING.md):  
 > Consider the people who will read your code, and make it look nice for them. It's sort of like driving a car: Perhaps you love doing donuts when you're alone, but with passengers the goal is to make the ride as smooth as possible.
