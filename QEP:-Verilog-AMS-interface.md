@@ -2,9 +2,13 @@
 
 ```
 Author: Guilherme
-Status: active, beta in Qucs 0.0.18
+Status: beta in Qucs 0.0.18, abandoned
 Created: 13/02/2014
 ```
+
+## Status
+
+This is obsolete, see issues qucs/#1094 and qucs/#1100. To pursue this further, fix qucsator/#52.
 
 ## Proposed workflow
 
