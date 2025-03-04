@@ -1,6 +1,8 @@
 # Contributing to Qucs
 
-The Qucs project is undergoing rapid development and any kind of help is welcome.
+The Qucs project welcomes any kind of help. See CONTRIBUTE for up to date information.
+
+## Old notes, archived
 
 There are a number of ways you can contribute to the project:
 - Writing code: fixing bugs, proposing new features.
