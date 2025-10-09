@@ -26,7 +26,7 @@ The following commands will be typed in the MSYS2 shell environment.
 
 - install these other packages
   - ``pacman --noconfirm -S git`` (takes some time)
-  - ``pacman --noconfirm -S mingw-w64-x86_64-qt4`` (takes even more time...)
+  - ``pacman --noconfirm -S mingw-w64-x86_64-qt5`` (takes even more time...)
 
 ## Note
 Apparently on Windows 10 setting `--prefix=/usr/local` is needed, otherwise the default installation directory is `/mingw64`. It can be omitted for other Windows versions.
