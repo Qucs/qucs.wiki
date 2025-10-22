@@ -42,9 +42,10 @@ cd ..
 ````
 
 ## Get the Qucs source code
-Clone the Git repository
+Clone the Git repository, master branch
 ```
 git clone https://github.com/Qucs/qucs.git
+git checkout master
 ```
 
 ## Build the Qucs GUI application
